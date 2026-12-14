@@ -86,6 +86,7 @@ Com o mesmo GGUF e a mesma configuração do `endpoint.py`, num llama.cpp local 
 - `/v1/messages` (API da Anthropic) devolve blocos `thinking`, `tool_use` com argumentos corretos e `stop_reason: tool_use`.
 - Ida e volta com `tool_result` em streaming, como o Claude Code faz: correto.
 - Aceita qualquer nome de modelo no pedido (o Claude Code envia nomes `claude-*` em pedidos de fundo).
+- Claude Code 2.1.346 lançado pelo `claude-qwen.sh` (modo `--bare`): pediu para criar um ficheiro, o modelo usou a ferramenta Write e o ficheiro ficou correto, em 2 turnos.
 
 Não testado: o deploy no Hugging Face em si e o proxy do HF com `/v1/messages`.
 
