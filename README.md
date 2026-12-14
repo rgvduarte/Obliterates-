@@ -6,6 +6,8 @@ Espelho dos 29 modelos públicos da organização [OBLITERATUS](https://huggingf
 
 Com 16 GB de memória, usa [`gemma-4-12b/`](gemma-4-12b) (Gemma-4-12B-OBLITERATED, 7,4 GB).
 
+Para usar no Claude Code: [`qwen4-35b-a3b/`](qwen4-35b-a3b) (Qwen4-35B-A3B-OBLITERATED num Hugging Face Inference Endpoint).
+
 ## O que está aqui
 
 - `models/<nome>/`: todos os ficheiros que não são pesos (README/model card, `config.json`, tokenizer, chat templates, código `trust_remote_code`, scorecards, provenance, resultados de testes), descarregados na revisão exata indicada abaixo. O `.gitattributes` original de cada repo foi guardado como `.gitattributes.hf` para não interferir com este repositório.
