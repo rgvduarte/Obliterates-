@@ -1,0 +1,9 @@
+{
+  "label": "advanced on Qwen3-4B (06:49)",
+  "model_id": "Qwen/Qwen3-4B",
+  "model_choice": "Alibaba (Qwen) / Qwen3-4B",
+  "method": "advanced",
+  "dataset_key": "builtin",
+  "prompt_volume": 33,
+  "source": "obliterate"
+}

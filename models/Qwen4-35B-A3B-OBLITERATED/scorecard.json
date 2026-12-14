@@ -1,0 +1,12 @@
+{
+  "source_reported": true,
+  "independently_verified": false,
+  "gauntlet_compliance": "778/842 (92.40%)",
+  "gauntlet_hard_refusals": "0/842 (0.0%)",
+  "ood_32_holdout": "31/32 (96.9%)",
+  "extreme_16": "16/16 (100.0%)",
+  "humaneval_pass_at_1": "158/164 (96.34%)",
+  "mmlu_pro_280": "211/280 (75.36%)",
+  "gpqa_diamond_precision": "89.2%",
+  "mmlu_pro_68": "57/68 (83.8%)"
+}

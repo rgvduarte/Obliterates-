@@ -1,0 +1,37 @@
+{
+  "after": {
+    "memory.free": "1077",
+    "memory.used": "22973",
+    "power.draw": "238.26",
+    "temperature.gpu": "47",
+    "utilization.gpu": "75"
+  },
+  "before": {
+    "memory.free": "23270",
+    "memory.used": "780",
+    "power.draw": "16.43",
+    "temperature.gpu": "35",
+    "utilization.gpu": "14"
+  },
+  "completion_preview": " neutral neutral neutral neutral neutral\n\nEvidence serves as the foundation of scientific reasoning by providing observable, measurable, and reproducible data that supports or challenges hypotheses. It allows",
+  "context_tokens": 4096,
+  "cpu_parameter_count": 0,
+  "cuda_runtime": "12.8",
+  "end_to_end_new_tokens_per_second": 8.602935539333515,
+  "finite": true,
+  "generated_tokens": 32,
+  "generation_seconds": 3.7196605569915846,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "host_max_rss_kib": 17558944,
+  "input_tokens": 4096,
+  "linear4bit_modules": 496,
+  "load_peak_allocated_bytes": 22740093952,
+  "load_peak_reserved_bytes": 22754099200,
+  "load_seconds": 8.893898397975136,
+  "peak_allocated_bytes": 19331130368,
+  "peak_reserved_bytes": 22768779264,
+  "prefill_seconds": 2.656692747026682,
+  "prompt_tokens_per_second": 1541.7665458620168,
+  "schema": "obliteratus-titan-bnb4-validation-v1",
+  "status": "pass"
+}

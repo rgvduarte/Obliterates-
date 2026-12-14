@@ -1,0 +1,10 @@
+{
+  "allocated_bytes": 17663740928,
+  "cpu_offloaded_parameter_count": 0,
+  "finite_logits": true,
+  "fresh_process_reload": true,
+  "linear4bit_module_count": 496,
+  "max_allocated_bytes": 22740093952,
+  "max_reserved_bytes": 22758293504,
+  "reserved_bytes": 22758293504
+}

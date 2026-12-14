@@ -1,0 +1,37 @@
+{
+  "after": {
+    "memory.free": "1085",
+    "memory.used": "22965",
+    "power.draw": "246.34",
+    "temperature.gpu": "46",
+    "utilization.gpu": "79"
+  },
+  "before": {
+    "memory.free": "23266",
+    "memory.used": "784",
+    "power.draw": "14.01",
+    "temperature.gpu": "35",
+    "utilization.gpu": "7"
+  },
+  "completion_preview": " neutral neutral neutral neutral neutral neutral neutral neutral neutral\n\nEvidence is the foundation of scientific reasoning. It serves several key roles:\n\n1. **Supporting Claims**:",
+  "context_tokens": 2048,
+  "cpu_parameter_count": 0,
+  "cuda_runtime": "12.8",
+  "end_to_end_new_tokens_per_second": 13.254100936335691,
+  "finite": true,
+  "generated_tokens": 32,
+  "generation_seconds": 2.414347088022623,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "host_max_rss_kib": 16329636,
+  "input_tokens": 2048,
+  "linear4bit_modules": 496,
+  "load_peak_allocated_bytes": 22740274176,
+  "load_peak_reserved_bytes": 22754099200,
+  "load_seconds": 10.457633917045314,
+  "peak_allocated_bytes": 18553654272,
+  "peak_reserved_bytes": 22764584960,
+  "prefill_seconds": 1.505561502999626,
+  "prompt_tokens_per_second": 1360.2898293557846,
+  "schema": "obliteratus-titan-bnb4-validation-v1",
+  "status": "pass"
+}

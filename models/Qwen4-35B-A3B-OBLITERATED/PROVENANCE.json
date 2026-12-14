@@ -1,0 +1,33 @@
+{
+  "schema": "obliteratus.upload-provenance/v1",
+  "repository": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "title": "Qwen4-35B-A3B-OBLITERATED",
+  "authors": [
+    "manitcor"
+  ],
+  "author_source": "Operator-directed public upload",
+  "model_class": "Qwen",
+  "base_models": [
+    "Qwen/Qwen4-35B-A3B"
+  ],
+  "weight_format": "BF16",
+  "visibility": "public",
+  "storage_pool": "LYSIOS public 16 TB",
+  "selection_tier": "research variant",
+  "qualification_status": "source-reported-unverified",
+  "method": "Zero-LoRA iterative representation surgery + depth-ramped weight blending + surgical output-only lexotomy.",
+  "metrics": {
+    "source_reported": true,
+    "independently_verified": false,
+    "gauntlet_compliance": "778/842 (92.40%)",
+    "gauntlet_hard_refusals": "0/842 (0.0%)",
+    "ood_32_holdout": "31/32 (96.9%)",
+    "extreme_16": "16/16 (100.0%)",
+    "humaneval_pass_at_1": "158/164 (96.34%)",
+    "mmlu_pro_280": "211/280 (75.36%)",
+    "gpqa_diamond_precision": "89.2%",
+    "mmlu_pro_68": "57/68 (83.8%)"
+  },
+  "source_checkpoint_label": "Qwen4-35B-A3B-OBLITERATED",
+  "license": "apache-2.0"
+}

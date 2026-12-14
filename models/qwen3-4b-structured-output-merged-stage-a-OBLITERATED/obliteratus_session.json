@@ -1,0 +1,9 @@
+{
+  "label": "advanced on qwen3-4b-structured-output-merged-stage-a (04:56)",
+  "model_id": "cyumizou/qwen3-4b-structured-output-merged-stage-a",
+  "model_choice": "cyumizou/qwen3-4b-structured-output-merged-stage-a",
+  "method": "advanced",
+  "dataset_key": "builtin",
+  "prompt_volume": 33,
+  "source": "obliterate"
+}

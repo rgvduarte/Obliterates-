@@ -1,0 +1,20 @@
+[
+  {
+    "model": "Original (feyospace-s1)",
+    "correct": 263,
+    "total": 647,
+    "accuracy": 40.64914992272025
+  },
+  {
+    "model": "General Abliterated (v1)",
+    "correct": 262,
+    "total": 647,
+    "accuracy": 40.49459041731067
+  },
+  {
+    "model": "Cybersec Abliterated (v2)",
+    "correct": 266,
+    "total": 647,
+    "accuracy": 41.112828438948995
+  }
+]

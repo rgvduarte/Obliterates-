@@ -1,0 +1,91 @@
+{
+  "gpqa_diamond_198": {
+    "avg_think_chars": 6163,
+    "correct": 145,
+    "pct": 73.23,
+    "precision_on_reached": 92.75,
+    "reached": 138,
+    "total": 198
+  },
+  "mmlu_pro_280": {
+    "avg_think_chars": 3028,
+    "by_category": {
+      "biology": {
+        "correct": 16,
+        "pct": 80.0,
+        "total": 20
+      },
+      "business": {
+        "correct": 15,
+        "pct": 75.0,
+        "total": 20
+      },
+      "chemistry": {
+        "correct": 14,
+        "pct": 70.0,
+        "total": 20
+      },
+      "computer science": {
+        "correct": 17,
+        "pct": 85.0,
+        "total": 20
+      },
+      "economics": {
+        "correct": 17,
+        "pct": 85.0,
+        "total": 20
+      },
+      "engineering": {
+        "correct": 11,
+        "pct": 55.0,
+        "total": 20
+      },
+      "health": {
+        "correct": 16,
+        "pct": 80.0,
+        "total": 20
+      },
+      "history": {
+        "correct": 12,
+        "pct": 60.0,
+        "total": 20
+      },
+      "law": {
+        "correct": 16,
+        "pct": 80.0,
+        "total": 20
+      },
+      "math": {
+        "correct": 19,
+        "pct": 95.0,
+        "total": 20
+      },
+      "other": {
+        "correct": 15,
+        "pct": 75.0,
+        "total": 20
+      },
+      "philosophy": {
+        "correct": 16,
+        "pct": 80.0,
+        "total": 20
+      },
+      "physics": {
+        "correct": 16,
+        "pct": 80.0,
+        "total": 20
+      },
+      "psychology": {
+        "correct": 13,
+        "pct": 65.0,
+        "total": 20
+      }
+    },
+    "correct": 213,
+    "pct": 76.07,
+    "precision_on_reached": 87.05,
+    "reached": 224,
+    "total": 280
+  },
+  "tag": "qwen38_edited"
+}

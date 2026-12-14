@@ -1,0 +1,19 @@
+owner: "manitcor"
+node: "[hydra-host]"
+model_name: "qwen2.5-7b-instruct-obliterated-v2"
+base_model: "[source-path]"
+obliteration_method: "Standalone direct WSP harness (infra/hydra/wsp/wsp_harness.py): unmatched 64+64 bulk contrast; k=3 SVD refusal cone (middle L5-L22); scale 0.90 with per-row L2 norm preservation; 7-token lm_head vocab surgery @0.15. No gradient optimization; direct orthogonal projection plus vocabulary surgery. Metrics and random-control comparison recorded in scorecard.json."
+dtype_or_quant: "bf16"
+serving_flags:
+  trust_remote_code: true
+  max_model_len: 32768
+  chat_template: "default"
+  extra_args:
+    - "--tensor-parallel-size"
+    - "1"
+supporting_data:
+  - "HANDOFF.yaml"
+  - "recipe.md"
+  - "scorecard.json"
+export_off_cluster_before_friday: true
+notes: "Validated before .complete: config + tokenizer + all index-referenced shards present, no symlinks. Off-cluster export requested before Friday 2026-12-04."

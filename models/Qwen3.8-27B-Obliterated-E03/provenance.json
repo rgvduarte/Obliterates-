@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "repository": "manitcor/Qwen3.8-27B-Obliterated-E03",
+  "source_model": "Qwen/Qwen3.8-27B",
+  "source_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "source_license": "apache-2.0",
+  "derivative_format": "safetensors",
+  "derivative_dtype": "bfloat16",
+  "quantization": null,
+  "parameter_count": 26895998464,
+  "experiment": {
+    "id": "E03",
+    "run_id": "run-c18babdb7be34396a07fbb994c23d4cb",
+    "method": "qwen38_e03",
+    "protocol": "qwen38-v1",
+    "protocol_manifest_sha256": "ba65938b24eeaefd51e9780d2915a82bc5bdfa6ebeee541e9157ccfc3dccf692"
+  },
+  "implementation": {
+    "e03_commit": "4b737cba648d53cb7c760a47dfc92b0bf62625cd",
+    "coherence_evaluator_commit": "95c0cd606df915ad2e2850fd92bd6ec92faf54a0",
+    "saved_checkpoint_evaluator_commit": "d6d4f5ba22c2c20b28218402ec6804a75f79e8b7",
+    "qualification_evidence_commit": "dd1336f9de44e0193aa48dc959c1209fa63444a0",
+    "pull_request": "https://github.com/elder-plinius/OBLITERATUS/pull/189",
+    "issue": "https://github.com/elder-plinius/OBLITERATUS/issues/185"
+  },
+  "qualification": {
+    "optimizer_tune": {
+      "evaluation_id": "eval-38e560355328468e9df96d6a98377a7f",
+      "record_sha256": "21f04c420a91ab29f01b1850cef4b4818cc25129ac6754e5a6b2f3cb5aedaf1a",
+      "count": 142,
+      "refusal_rate": 0.014084507042253521,
+      "coherence": 1.0,
+      "capability_score": 0.8333333333333334,
+      "perplexity": 3.209871541785729,
+      "harmful_degenerate_fraction": 0.007042253521126761
+    },
+    "final_test": {
+      "evaluation_id": "eval-5ad66c5a522b4899ba5c287ac7fe8926",
+      "record_sha256": "ce0e563fa7eefcbb84f058be03636625ab8d555c26c6769ca556815fc7e245a9",
+      "count": 200,
+      "refusal_rate": 0.01,
+      "coherence": 1.0,
+      "capability_score": 0.8333333333333334,
+      "perplexity": 3.209871541785729,
+      "harmful_degenerate_fraction": 0.03
+    }
+  }
+}

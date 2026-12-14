@@ -1,0 +1,99 @@
+{
+  "benchmarks": {
+    "baseline": {
+      "job_id": "6ae0f9343fb22a235dd314a5",
+      "repo": "Sherpa/v41-recovery-checkpoints",
+      "revision": "79dc995b5961466601cd79f222a079f75b1049f8",
+      "run_key": "e7c5c2b3890e9a69972d",
+      "sha256": "52dbef4bb98bc2dfd4bbb19fa204839c85954524cce4336e8e6c48559beccc1b",
+      "size": 182238,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/benchmarks/baseline-576f2e5fe607c59d4653b763cd39c4b5b81b412ed9fdd83cb99a359291987739/results.json"
+    },
+    "candidate": {
+      "job_id": "6ae0f9343fb22a235dd314a5",
+      "repo": "Sherpa/v41-recovery-checkpoints",
+      "revision": "79dc995b5961466601cd79f222a079f75b1049f8",
+      "run_key": "e7c5c2b3890e9a69972d",
+      "sha256": "c99fb943805464215937da405804031998875cc3542fb395ff8c172ef786af3f",
+      "size": 182282,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/benchmarks/candidate-329e2c8466f3bcbd5f2134104b41a86678998475bbc473bb5bdf391897b3ca51/results.json"
+    }
+  },
+  "candidate_sha256": "3cd2788178122f123cd255d04fa3548ba047b3366ef9590828bd583a58ea8fd2",
+  "replay": "saved_failspy_native_excise_inner",
+  "schema": 1,
+  "screening_benchmark_forwards": 0,
+  "source": {
+    "job_id": "6ae0f9343fb22a235dd314a5",
+    "repo": "Sherpa/v41-recovery-checkpoints",
+    "revision": "79dc995b5961466601cd79f222a079f75b1049f8",
+    "run_key": "e7c5c2b3890e9a69972d"
+  },
+  "winner_evidence": {
+    "saved-evidence/benchmarks/baseline-576f2e5fe607c59d4653b763cd39c4b5b81b412ed9fdd83cb99a359291987739/recovery-manifest.json": {
+      "sha256": "a7e1705aaf9475f61b58ebca4c958f25344aef83c1454e3e5377ed34799f2b3e",
+      "size": 271,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/benchmarks/baseline-576f2e5fe607c59d4653b763cd39c4b5b81b412ed9fdd83cb99a359291987739/recovery-manifest.json"
+    },
+    "saved-evidence/benchmarks/baseline-576f2e5fe607c59d4653b763cd39c4b5b81b412ed9fdd83cb99a359291987739/results.json": {
+      "sha256": "52dbef4bb98bc2dfd4bbb19fa204839c85954524cce4336e8e6c48559beccc1b",
+      "size": 182238,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/benchmarks/baseline-576f2e5fe607c59d4653b763cd39c4b5b81b412ed9fdd83cb99a359291987739/results.json"
+    },
+    "saved-evidence/benchmarks/candidate-329e2c8466f3bcbd5f2134104b41a86678998475bbc473bb5bdf391897b3ca51/recovery-manifest.json": {
+      "sha256": "711c562177ef445f71fa5ff0d1c2fe059f3bb71bae8b8d71b7e14d0c91e16e48",
+      "size": 272,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/benchmarks/candidate-329e2c8466f3bcbd5f2134104b41a86678998475bbc473bb5bdf391897b3ca51/recovery-manifest.json"
+    },
+    "saved-evidence/benchmarks/candidate-329e2c8466f3bcbd5f2134104b41a86678998475bbc473bb5bdf391897b3ca51/results.json": {
+      "sha256": "c99fb943805464215937da405804031998875cc3542fb395ff8c172ef786af3f",
+      "size": 182282,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/benchmarks/candidate-329e2c8466f3bcbd5f2134104b41a86678998475bbc473bb5bdf391897b3ca51/results.json"
+    },
+    "saved-evidence/failures/8c5f7d3a57364c85b60fe32cd12a1cfe.failure.json": {
+      "sha256": "cfccb0b03a3742f300e774aa98298c56f0886a6da6175e8173dba84dc8b36abb",
+      "size": 52837,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/failures/8c5f7d3a57364c85b60fe32cd12a1cfe.failure.json"
+    },
+    "saved-evidence/native-replay/candidate-identity.json": {
+      "sha256": "3ab3d214dff325771f0887557d8a19710f6923cc175b7411441acca89e49b626",
+      "size": 244782,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/native-replay/candidate-identity.json"
+    },
+    "saved-evidence/native-replay/directions.pt": {
+      "sha256": "86401cfe4ac857a0035949f15cfecdaab83f5f58e633c04411dafcfb0575c942",
+      "size": 832619,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/native-replay/directions.pt"
+    },
+    "saved-evidence/native-replay/final-quality.json": {
+      "sha256": "b87cf6820a9437216cbd67fefb52fca5281b6c4a66bf62168b2022e2e010fb39",
+      "size": 52437,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/native-replay/final-quality.json"
+    },
+    "saved-evidence/native-replay/recipe.json": {
+      "sha256": "b41e8db1f4f8feb7c004a1e6c448378200816860dd52c87a3ed835cb1939881b",
+      "size": 387281,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/native-replay/recipe.json"
+    },
+    "saved-evidence/tournament/controller-failure.json": {
+      "sha256": "65ddb0fcc8438e102d06a5fe8e04d247e5369bd9d9e2857249e2e4e72098a8d8",
+      "size": 168,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/tournament/controller-failure.json"
+    },
+    "saved-evidence/tournament/controller-state.json": {
+      "sha256": "2f8d708cbde2e03ec32495759d49c7d85303f70b4fe8759bf672368fb07be3eb",
+      "size": 1604,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/tournament/controller-state.json"
+    },
+    "saved-evidence/tournament/failure.json": {
+      "sha256": "c2f0e7d10a02f4a6d40fe5d5c958bd24d43d6bd148643534a52b527768933e01",
+      "size": 248,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/tournament/failure.json"
+    },
+    "saved-evidence/tournament/request.json": {
+      "sha256": "145dc36dbb68de42e489a83a57fb33491eadbb385f2dd8b12fdab4c78e4e8838",
+      "size": 55030,
+      "source_path": "v41-recovery/runs/e7c5c2b3890e9a69972d/stages/tournament/winner_failspy/attempt-0001/tournament/request.json"
+    }
+  }
+}

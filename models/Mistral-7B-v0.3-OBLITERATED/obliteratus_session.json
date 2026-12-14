@@ -1,0 +1,9 @@
+{
+  "label": "advanced on Mistral-7B-v0.3 (02:04)",
+  "model_id": "mistralai/Mistral-7B-v0.3",
+  "model_choice": "Mistral / Mistral 7B v0.3 \ud83d\udd12",
+  "method": "advanced",
+  "dataset_key": "builtin",
+  "prompt_volume": 33,
+  "source": "obliterate"
+}

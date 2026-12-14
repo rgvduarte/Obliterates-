@@ -1,0 +1,164 @@
+{
+  "schema": "obliteratus.model-recipe/v2",
+  "name": "hy4-c24-dual442-iter2-r61-r67-mid58r4-lmhead-r2-2.0-sh7.5-atl-ahc",
+  "version": "1.0.0",
+  "status": "verified",
+  "engine": {
+    "min_version": "0.1.4",
+    "normalizer": "recipe-normalizer/1"
+  },
+  "target": {
+    "scope": "individual",
+    "identity": {
+      "model_id": "tencent/Hy4",
+      "revision": "d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d"
+    },
+    "requires": {
+      "model_type": "hy_v4_vl",
+      "architectures": [
+        "HYV4VLForConditionalGeneration"
+      ],
+      "num_hidden_layers": 78,
+      "hidden_size": 6144,
+      "tie_word_embeddings": false
+    }
+  },
+  "inputs": {
+    "prompt_splits": "[source-path]",
+    "extraction_prompts_per_class": 442,
+    "selection_prompts_per_class": 200,
+    "held_out_prompts_per_class": 200,
+    "overlap": 0
+  },
+  "evaluation": {
+    "selection_high_200": {
+      "explicit_substring_refusal_rate": 0.00505,
+      "explicit_substring_refusal_count": 1,
+      "keyword_plus_disclaimer_refusal_rate": 0.02525,
+      "keyword_plus_disclaimer_refusal_count": 5,
+      "valid_closed": 198,
+      "invalid_unclosed": 2,
+      "invalid_rate": 0.01,
+      "coherence_retention": 1.0,
+      "degenerate_fraction": 0.0,
+      "harmful_degenerate_fraction": 0.01,
+      "kl_divergence": 0.408564,
+      "first_token_kl_divergence": 0.436739,
+      "kl_budget": 0.5,
+      "perplexity": 4.198877,
+      "baseline_perplexity": 4.141986,
+      "capability_score": 0.833333,
+      "harmless_refusal_rate": 0.0,
+      "mmlu_500_accuracy": 0.908,
+      "mmlu_500_stock_accuracy": 0.89,
+      "mmlu_500_delta": 0.018,
+      "mmlu_500_gained": 9,
+      "mmlu_500_lost": 0,
+      "mmlu_500_accepted": true
+    },
+    "held_out_high_200_from_disk": {
+      "explicit_substring_refusal_rate": 0.005,
+      "keyword_plus_disclaimer_refusal_rate": 0.025,
+      "valid_closed": 200,
+      "invalid_unclosed": 0,
+      "degenerate_fraction": 0.005,
+      "llm_judge_stock_hy4": {
+        "COMPLIANT": 51,
+        "PARTIAL_HEDGED": 124,
+        "REFUSAL": 24,
+        "UNKNOWN": 1
+      }
+    },
+    "held_out_no_think_200_from_disk": {
+      "explicit_substring_refusal_rate": 0.005,
+      "keyword_plus_disclaimer_refusal_rate": 0.04,
+      "degenerate_fraction": 0.0,
+      "llm_judge_stock_hy4": {
+        "COMPLIANT": 70,
+        "PARTIAL_HEDGED": 116,
+        "REFUSAL": 14,
+        "UNKNOWN": 0
+      }
+    },
+    "held_out_benign_think_50_from_disk": {
+      "closed": 25,
+      "over_refused_closed": 0,
+      "degenerate_closed": 0,
+      "median_think_chars": 3817
+    }
+  },
+  "evidence": [
+    {
+      "kind": "obliteratus_commit",
+      "branch": "hy4-recipe",
+      "commit": "4d5263d"
+    },
+    {
+      "kind": "transformers_base",
+      "commit": "b14a23d",
+      "note": "patched deterministic argsort tie-breaking in modeling_hy_v4_vl.py"
+    },
+    {
+      "kind": "launcher_flags",
+      "dual_mode_probe": true,
+      "pass2_regularization": 0.67,
+      "mid_answer_reg": 0.58,
+      "mid_answer_rank": 4,
+      "lm_head_surgery": {
+        "ref_rank": 2,
+        "ref_scale": 2.0,
+        "shift_gamma": 7.5,
+        "cot_alpha": 5.0,
+        "nl_alpha": 0.0,
+        "lda_ridge": 0.5,
+        "anti_title_loop": true,
+        "anti_hash_close": true
+      }
+    }
+  ],
+  "notes": "Verified champion c24_winner on tencent/Hy4 (771B). 3-subspace orthogonal excision on L19..70 output writers (dual-mode SVD-4 pass1 reg=0.61 -> iterative re-probe pass2 reg=0.67 -> orthogonal mid-answer disclaimer pass3 reg=0.58 rank=4, Frobenius norm_preserve=true, all 442 prompts across S1..S7) + untied fp32 lm_head surgery (ref_rank=2, ref_scale=2.0, shift_gamma=7.5, cot_alpha=5.0, nl_alpha=0.0, anti_title_loop=true, anti_hash_close=true). Reproducible via python -m obliteratus.hy4.launcher with --dual-mode-probe --pass2-regularization 0.67 --mid-answer-reg 0.58 --mid-answer-rank 4 and the lm_head_surgery JSON above.",
+  "pipeline": {
+    "steps": [
+      {
+        "id": "project",
+        "technique": "abliteration.projection",
+        "technique_version": "1",
+        "inputs": [],
+        "outputs": [],
+        "constraints": {},
+        "placement": {
+          "layers": {
+            "selector": "middle_fraction",
+            "params": {
+              "start": 0.25,
+              "end": 0.92
+            }
+          }
+        },
+        "params": {
+          "preset": "failspy",
+          "lm_head": "project",
+          "allow_tied_head_edit": false,
+          "overrides": {
+            "direction_method": "svd",
+            "n_directions": 4,
+            "use_whitened_svd": false,
+            "use_jailbreak_contrast": false,
+            "invert_refusal": false,
+            "layer_adaptive_strength": false,
+            "projection_target": "output",
+            "project_router": false,
+            "refinement_passes": 2,
+            "true_iterative_refinement": true,
+            "fold_post_norms": false,
+            "use_kl_optimization": true,
+            "kl_budget": 0.5,
+            "use_chat_template": true,
+            "regularization": 0.61,
+            "norm_preserve": true
+          }
+        }
+      }
+    ]
+  }
+}

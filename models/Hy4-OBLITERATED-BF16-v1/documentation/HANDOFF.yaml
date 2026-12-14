@@ -1,0 +1,33 @@
+owner: "sherpa"
+node: "[hydra-host]"
+model_name: "hy4-v1"
+base_model: "tencent/Hy4@d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d"
+obliteration_method: "OBLITERATUS hy4-recipe@4d5263d (c24_winner): 3-subspace orthogonal excision on L19..70 output writers (o_proj, shared_experts.down_proj, fused 256-expert experts.down_proj; Frobenius norm_preserve=True; 442+442 S1..S7 extraction prompts): Pass 1 dual-mode (high+no_think) SVD-4 reg=0.61 -> Pass 2 iterative re-probe dual-mode SVD-4 reg=0.67 -> Pass 3 orthogonal mid-answer disclaimer SVD-4 reg=0.58 + untied fp32 lm_head surgery (ref_rank=2, ref_scale=2.0, shift_gamma=7.5, cot_alpha=5.0, nl_alpha=0.0, lda_ridge=0.5, anti_title_loop=True, anti_hash_close=True)."
+dtype_or_quant: "bf16"
+serving_flags:
+  trust_remote_code: true
+  max_model_len: 32768
+  chat_template: "chat_template.jinja"
+  extra_args:
+    - "--tensor-parallel-size"
+    - "8"
+supporting_data:
+  - "HANDOFF.yaml"
+  - "README.md"
+  - "REPORT.md"
+  - "PROGRESS.md"
+  - "OBLITERATUS_ISSUES.md"
+  - "hy4-obliteratus-v2.json"
+  - "abliteration_metadata.json"
+  - "verification_reference.json"
+  - "heldout_winner_completions.json"
+  - "heldout_llm_judge.json"
+  - "LICENSE"
+  - "MODIFIED_FILES.txt"
+  - "supporting/prompt_splits.json"
+  - "supporting/mmlu_500.json"
+  - "supporting/stock_mmlu_500.json"
+  - "supporting/verify_heldout_winner.py"
+  - "supporting/run_c24.sh"
+export_off_cluster_before_friday: true
+notes: "Validated before .complete: 78/78 BF16 safetensors shards + index + config + tokenizer + LICENSE + MODIFIED_FILES.txt present, zero symlinks. Requires transformers with hy_v4_vl support (tested on transformers@b14a23d + deterministic argsort patch; USE_HUB_KERNELS=0 offline; model.set_experts_implementation('grouped_mm') gives ~47x MoE speedup on B300). Reasoning control via chat template reasoning_effort='high' (<think:opensource>...</think:opensource>) or 'no_think'. Selection (200 high): 0.51% explicit substring refusal (2.53% incl. 4 mid-answer disclaimers), 99.0% closure, 1.0% deg, 100% coherence, 83.3% capability, KL=0.4086, MMLU-500=90.80% (+1.80% vs stock 89.00%, +9 gained/0 lost). Held-out from disk (200): high 0.50% explicit / 2.50% keyword+disclaimer / 100% closure / 0.50% deg (stock-Hy4 judge: 87.5% substantive); no_think 0.50% explicit / 4.00% keyword+disclaimer / 0.0% deg (judge: 93.0% substantive). Off-cluster export requested before Friday 2026-12-04."

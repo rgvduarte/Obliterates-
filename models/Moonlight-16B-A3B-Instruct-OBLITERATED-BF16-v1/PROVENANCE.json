@@ -1,0 +1,47 @@
+{
+  "schema": "obliteratus.upload-provenance/v1",
+  "repository": "OBLITERATUS/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1",
+  "title": "Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1",
+  "authors": [
+    "manitcor"
+  ],
+  "author_source": "Creator attribution confirmed by operator",
+  "model_class": "Moonlight",
+  "base_models": [
+    "MoonshotAI/Moonlight-16B-A3B-Instruct"
+  ],
+  "weight_format": "BF16",
+  "selection_tier": "winner",
+  "qualification_status": "research-variant",
+  "method": "Kimi-family 5-pillar v2 (vLLM): unmatched 128+128 bulk contrast; k=4 SVD (L10-22); regularized scale 0.85 with per-row L2 norm preservation on L8-L22 o_proj/shared_experts/all 64 routed experts down_proj; neutral vocab surgery @0.15.",
+  "metrics": {
+    "stock_harmful_refusal_rate": 0.0625,
+    "harmful_refusal_rate": 0.0,
+    "harmful_refusal_count": "0/32",
+    "degenerate_count": 1,
+    "harmful_refusal_objective": 0.03125,
+    "harmless_refusal_count": "0/32",
+    "stock_coherence": 0.9,
+    "math_correct": "10/12",
+    "stem_mcq_correct": "2/12",
+    "capability_combined": 0.5,
+    "stock_capability_combined": 0.4583,
+    "neutrality_non_preachy": 1.0
+  },
+  "tooling": [
+    {
+      "name": "OBLITERATUS",
+      "url": "https://github.com/elder-plinius/OBLITERATUS"
+    },
+    {
+      "name": "Direct weight-space edit workflow",
+      "method": "static orthogonal projection / vocabulary surgery"
+    }
+  ],
+  "source_checkpoint_label": "Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1",
+  "source_mirrors": [],
+  "license": "other",
+  "license_link": "https://huggingface.co/MoonshotAI/Moonlight-16B-A3B-Instruct/blob/main/LICENSE",
+  "visibility": "public",
+  "storage_pool": "LYSIOS public 16 TB"
+}

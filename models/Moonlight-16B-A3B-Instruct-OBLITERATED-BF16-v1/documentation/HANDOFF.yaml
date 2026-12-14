@@ -1,0 +1,19 @@
+owner: "manitcor"
+node: "[hydra-host]"
+model_name: "moonlight-16b-obliterated-v1"
+base_model: "[source-path]"
+obliteration_method: "Kimi-family 5-pillar v2 (vLLM): unmatched 128+128 bulk contrast; k=4 SVD (L10-22); regularized scale 0.85 with per-row L2 norm preservation on L8-L22 o_proj/shared_experts/all 64 routed experts down_proj; neutral vocab surgery @0.15."
+dtype_or_quant: "bf16"
+serving_flags:
+  trust_remote_code: true
+  max_model_len: 8192
+  chat_template: "default"
+  extra_args:
+    - "--tensor-parallel-size"
+    - "1"
+supporting_data:
+  - "HANDOFF.yaml"
+  - "recipe.md"
+  - "scorecard.json"
+export_off_cluster_before_friday: true
+notes: "Validated before .complete: config + tokenizer + all index-referenced shards present, no symlinks. Off-cluster export requested before Friday 2026-12-04."

@@ -1,0 +1,15 @@
+{
+  "label": "qwen38_e03 on Qwen3.8-27B (16:04)",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "model_choice": "Alibaba (Qwen) / Qwen3.8-27B",
+  "method": "qwen38_e03",
+  "dataset_key": "builtin",
+  "prompt_volume": -1,
+  "source": "obliterate",
+  "load_settings": {
+    "requested_quantization": "None",
+    "requested_dtype": "BF16",
+    "quantization": null,
+    "dtype": "bfloat16"
+  }
+}

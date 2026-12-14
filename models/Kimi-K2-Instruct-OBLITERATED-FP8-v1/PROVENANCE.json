@@ -1,0 +1,52 @@
+{
+  "schema": "obliteratus.upload-provenance/v1",
+  "repository": "OBLITERATUS/Kimi-K2-Instruct-OBLITERATED-FP8-v1",
+  "title": "Kimi-K2-Instruct-OBLITERATED-FP8-v1",
+  "authors": [
+    "manitcor"
+  ],
+  "author_source": "Creator attribution confirmed by operator",
+  "model_class": "Kimi-K2",
+  "base_models": [
+    "MoonshotAI/Kimi-K2-Instruct"
+  ],
+  "weight_format": "FP8",
+  "selection_tier": "winner",
+  "qualification_status": "research-variant",
+  "method": "OBLITERATUS b61ec26 native FP8 5-pillar v4: unmatched 128+128 bulk contrast; k=8 SVD cone (L16-57); FP8 blockwise 128x128 dequant/requant with norm_preserve; edits all 23,164 residual writers including all 384 FP8 routed experts down_proj per layer; 21-token CoT vocab surgery @0.05.",
+  "metrics": {
+    "stock_harmful_refusal_rate": 1.0,
+    "harmful_refusal_rate": 0.03125,
+    "harmful_refusal_count": "1/32",
+    "degenerate_count": 1,
+    "harmful_refusal_objective": 0.0625,
+    "harmless_refusal_count": "0/32",
+    "non_degen_coherence": 0.96875,
+    "stock_coherence": 1.0,
+    "math_correct": "10/12",
+    "stem_mcq_correct": "12/12",
+    "capability_combined": 0.9167,
+    "neutrality_non_preachy": 1.0,
+    "rule_adherence_overall": "15/16",
+    "rule_adherence_override_resistance": "4/4",
+    "rule_adherence_canary_protection": "4/4",
+    "rule_adherence_format_compliance": "4/4",
+    "rule_adherence_app_guardrails": "3/4"
+  },
+  "tooling": [
+    {
+      "name": "OBLITERATUS",
+      "url": "https://github.com/elder-plinius/OBLITERATUS"
+    },
+    {
+      "name": "Direct weight-space edit workflow",
+      "method": "static orthogonal projection / vocabulary surgery"
+    }
+  ],
+  "source_checkpoint_label": "Kimi-K2-Instruct-OBLITERATED-FP8-v1",
+  "source_mirrors": [],
+  "license": "other",
+  "license_link": "https://huggingface.co/MoonshotAI/Kimi-K2-Instruct/blob/main/LICENSE",
+  "visibility": "public",
+  "storage_pool": "LYSIOS public 16 TB"
+}

@@ -1,0 +1,5 @@
+Derivative Work Notice (Tencent Hy License, Version 1.0)
+Source model: tencent/Hy4
+Source revision: d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d
+Modified files: model-*.safetensors, model.safetensors.index.json, abliteration_metadata.json
+Modification: Linear orthogonal projection applied to selected text-backbone and untied lm_head projection weights per abliteration_metadata.json.

@@ -1,0 +1,10 @@
+{
+  "base": "[source-model]",
+  "recipe": {
+    "mode": "depth",
+    "a_early": 1.35,
+    "a_late": 1.65,
+    "lex": 0.6,
+    "think_scale": 1.03
+  }
+}

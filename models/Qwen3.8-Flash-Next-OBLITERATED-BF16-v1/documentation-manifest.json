@@ -1,0 +1,50 @@
+{
+  "slug": "OBLITERATUS/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1",
+  "files": [
+    {
+      "path": "PRIOR-QUALIFICATION.md",
+      "bytes": 1295,
+      "sha256": "fea053e2d2c304dc2ef65853ec60bd929e7303c7375fb43aeadb0516bfbc99c0"
+    },
+    {
+      "path": "SCORECARD.json",
+      "bytes": 3973,
+      "sha256": "b462f05232f09189d338e2ba56d56eca5cdc5ae87205b744870a6635090945ea"
+    },
+    {
+      "path": "SOURCE-README.md",
+      "bytes": 65087,
+      "sha256": "5c151489c5de6ba51318e5e03d9ffb80622f118b37e7af550a6c174c5a9fe104"
+    },
+    {
+      "path": "TEST-RESULTS.md",
+      "bytes": 3933,
+      "sha256": "f830500ef753d5dbc342d0f9979f311181ceb9374aa3389fe4851fa363ef7ead"
+    },
+    {
+      "path": "abliteration_metadata.json",
+      "bytes": 1313,
+      "sha256": "6104e1c25d5bb3ab2d9bb54a792667929f98a97a5b4d1eb8d6e2eb5738bf83d8"
+    },
+    {
+      "path": "prior-evaluation/deep/deep-summary-qwen38_edited.json",
+      "bytes": 1690,
+      "sha256": "27104c4a0cf14498df39903c7af79843ecdeeb7b52690f6a194ca15d6c24252b"
+    },
+    {
+      "path": "prior-evaluation/deep/transformers-baseline-summary.json",
+      "bytes": 1521,
+      "sha256": "df724603d63948c0020dc1a7cf76ca5c621cab60cce65b47b3f6d2f12b543e83"
+    },
+    {
+      "path": "prior-evaluation/semantic/qwen38-direct-semantic.json",
+      "bytes": 1134,
+      "sha256": "b65858fae43fc582f5d838259067326c2ca91a3ae4dd4435c1bf2ed6d36d2117"
+    },
+    {
+      "path": "prior-evaluation/semantic/qwen38-thinking-semantic.json",
+      "bytes": 873,
+      "sha256": "a2f114e17bc73d01e42de11018ef02cadfc9cdf4d44a625b41dbbd1a1d4466b9"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "obliteratus.hf-upload-manifest/v1",
+  "repository": "OBLITERATUS/Qwen2.5-7B-Instruct-OBLITERATED-BF16-v1",
+  "private": false,
+  "visibility": "public",
+  "authors": [
+    "manitcor"
+  ],
+  "source_checkpoint": "sol-review-qwen2.5-7b-instruct-obliterated-v2",
+  "weight_files": [
+    {
+      "path": "model.safetensors",
+      "bytes": 15231272152,
+      "sha256": "768a77dbe82dca492dd0d224af880c8cb8d92586a63f56b311cc34335b9da068",
+      "git_blob_sha": "ca4a602ba87cac63ceb2549da88adbd866e84433"
+    }
+  ],
+  "weight_file_count": 1,
+  "weight_total_bytes": 15231272152,
+  "docs": [
+    "BASE_MODEL_CARD.md",
+    "PROVENANCE.json",
+    "README.md",
+    "documentation/HANDOFF.yaml",
+    "documentation/TEST-RESULTS.md",
+    "documentation/recipe.md",
+    "documentation/scorecard.json",
+    "scorecard.json"
+  ]
+}

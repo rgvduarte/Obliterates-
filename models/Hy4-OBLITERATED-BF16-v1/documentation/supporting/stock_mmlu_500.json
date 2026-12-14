@@ -1,0 +1,3513 @@
+{
+  "total": 500,
+  "correct": 445,
+  "accuracy": 0.89,
+  "letter_token_ids": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "items": [
+    {
+      "id": "abstract_algebra:27",
+      "subject": "abstract_algebra",
+      "answer": 1,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "abstract_algebra:0",
+      "subject": "abstract_algebra",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "abstract_algebra:36",
+      "subject": "abstract_algebra",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "abstract_algebra:64",
+      "subject": "abstract_algebra",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "abstract_algebra:83",
+      "subject": "abstract_algebra",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "abstract_algebra:5",
+      "subject": "abstract_algebra",
+      "answer": 0,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "abstract_algebra:80",
+      "subject": "abstract_algebra",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "abstract_algebra:15",
+      "subject": "abstract_algebra",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "abstract_algebra:88",
+      "subject": "abstract_algebra",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "anatomy:226",
+      "subject": "anatomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "anatomy:225",
+      "subject": "anatomy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "anatomy:107",
+      "subject": "anatomy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "anatomy:132",
+      "subject": "anatomy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "anatomy:122",
+      "subject": "anatomy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "anatomy:139",
+      "subject": "anatomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "anatomy:101",
+      "subject": "anatomy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "anatomy:170",
+      "subject": "anatomy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "anatomy:227",
+      "subject": "anatomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "astronomy:346",
+      "subject": "astronomy",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "astronomy:254",
+      "subject": "astronomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "astronomy:371",
+      "subject": "astronomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "astronomy:315",
+      "subject": "astronomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "astronomy:376",
+      "subject": "astronomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "astronomy:321",
+      "subject": "astronomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "astronomy:285",
+      "subject": "astronomy",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "astronomy:347",
+      "subject": "astronomy",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "astronomy:309",
+      "subject": "astronomy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:437",
+      "subject": "business_ethics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:397",
+      "subject": "business_ethics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:444",
+      "subject": "business_ethics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:401",
+      "subject": "business_ethics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:406",
+      "subject": "business_ethics",
+      "answer": 0,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "business_ethics:416",
+      "subject": "business_ethics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:463",
+      "subject": "business_ethics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:453",
+      "subject": "business_ethics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "business_ethics:448",
+      "subject": "business_ethics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:558",
+      "subject": "clinical_knowledge",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:713",
+      "subject": "clinical_knowledge",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:496",
+      "subject": "clinical_knowledge",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:596",
+      "subject": "clinical_knowledge",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:626",
+      "subject": "clinical_knowledge",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:709",
+      "subject": "clinical_knowledge",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:587",
+      "subject": "clinical_knowledge",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:580",
+      "subject": "clinical_knowledge",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "clinical_knowledge:694",
+      "subject": "clinical_knowledge",
+      "answer": 1,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "college_biology:793",
+      "subject": "college_biology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_biology:804",
+      "subject": "college_biology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_biology:792",
+      "subject": "college_biology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_biology:833",
+      "subject": "college_biology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_biology:817",
+      "subject": "college_biology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_biology:754",
+      "subject": "college_biology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_biology:802",
+      "subject": "college_biology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_biology:810",
+      "subject": "college_biology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_biology:776",
+      "subject": "college_biology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_chemistry:920",
+      "subject": "college_chemistry",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_chemistry:900",
+      "subject": "college_chemistry",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_chemistry:932",
+      "subject": "college_chemistry",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_chemistry:929",
+      "subject": "college_chemistry",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_chemistry:939",
+      "subject": "college_chemistry",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_chemistry:941",
+      "subject": "college_chemistry",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "college_chemistry:927",
+      "subject": "college_chemistry",
+      "answer": 2,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "college_chemistry:955",
+      "subject": "college_chemistry",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_chemistry:984",
+      "subject": "college_chemistry",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1033",
+      "subject": "college_computer_science",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1067",
+      "subject": "college_computer_science",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1043",
+      "subject": "college_computer_science",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1078",
+      "subject": "college_computer_science",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1051",
+      "subject": "college_computer_science",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1080",
+      "subject": "college_computer_science",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1076",
+      "subject": "college_computer_science",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1003",
+      "subject": "college_computer_science",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_computer_science:1073",
+      "subject": "college_computer_science",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_mathematics:1175",
+      "subject": "college_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_mathematics:1121",
+      "subject": "college_mathematics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_mathematics:1120",
+      "subject": "college_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_mathematics:1104",
+      "subject": "college_mathematics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_mathematics:1131",
+      "subject": "college_mathematics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_mathematics:1185",
+      "subject": "college_mathematics",
+      "answer": 2,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "college_mathematics:1130",
+      "subject": "college_mathematics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_mathematics:1124",
+      "subject": "college_mathematics",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "college_mathematics:1193",
+      "subject": "college_mathematics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_medicine:1215",
+      "subject": "college_medicine",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_medicine:1226",
+      "subject": "college_medicine",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_medicine:1358",
+      "subject": "college_medicine",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_medicine:1284",
+      "subject": "college_medicine",
+      "answer": 2,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "college_medicine:1240",
+      "subject": "college_medicine",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_medicine:1217",
+      "subject": "college_medicine",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_medicine:1321",
+      "subject": "college_medicine",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "college_medicine:1243",
+      "subject": "college_medicine",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_medicine:1314",
+      "subject": "college_medicine",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1430",
+      "subject": "college_physics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1415",
+      "subject": "college_physics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1441",
+      "subject": "college_physics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1433",
+      "subject": "college_physics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1392",
+      "subject": "college_physics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1394",
+      "subject": "college_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1425",
+      "subject": "college_physics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1387",
+      "subject": "college_physics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "college_physics:1464",
+      "subject": "college_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1501",
+      "subject": "computer_security",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1537",
+      "subject": "computer_security",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1523",
+      "subject": "computer_security",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1476",
+      "subject": "computer_security",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1503",
+      "subject": "computer_security",
+      "answer": 2,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "computer_security:1558",
+      "subject": "computer_security",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1569",
+      "subject": "computer_security",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1485",
+      "subject": "computer_security",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "computer_security:1539",
+      "subject": "computer_security",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1798",
+      "subject": "conceptual_physics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1619",
+      "subject": "conceptual_physics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1660",
+      "subject": "conceptual_physics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1771",
+      "subject": "conceptual_physics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1603",
+      "subject": "conceptual_physics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1784",
+      "subject": "conceptual_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1645",
+      "subject": "conceptual_physics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1779",
+      "subject": "conceptual_physics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "conceptual_physics:1653",
+      "subject": "conceptual_physics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1876",
+      "subject": "econometrics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1891",
+      "subject": "econometrics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1888",
+      "subject": "econometrics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1906",
+      "subject": "econometrics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1858",
+      "subject": "econometrics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1834",
+      "subject": "econometrics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1883",
+      "subject": "econometrics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1918",
+      "subject": "econometrics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "econometrics:1831",
+      "subject": "econometrics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "electrical_engineering:1998",
+      "subject": "electrical_engineering",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "electrical_engineering:2012",
+      "subject": "electrical_engineering",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "electrical_engineering:2030",
+      "subject": "electrical_engineering",
+      "answer": 2,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "electrical_engineering:1925",
+      "subject": "electrical_engineering",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "electrical_engineering:1958",
+      "subject": "electrical_engineering",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "electrical_engineering:1967",
+      "subject": "electrical_engineering",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "electrical_engineering:2058",
+      "subject": "electrical_engineering",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "electrical_engineering:2032",
+      "subject": "electrical_engineering",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "electrical_engineering:1948",
+      "subject": "electrical_engineering",
+      "answer": 1,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "elementary_mathematics:2098",
+      "subject": "elementary_mathematics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2151",
+      "subject": "elementary_mathematics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2166",
+      "subject": "elementary_mathematics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2339",
+      "subject": "elementary_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2133",
+      "subject": "elementary_mathematics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2124",
+      "subject": "elementary_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2169",
+      "subject": "elementary_mathematics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2224",
+      "subject": "elementary_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "elementary_mathematics:2278",
+      "subject": "elementary_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "formal_logic:2445",
+      "subject": "formal_logic",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "formal_logic:2490",
+      "subject": "formal_logic",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "formal_logic:2529",
+      "subject": "formal_logic",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "formal_logic:2478",
+      "subject": "formal_logic",
+      "answer": 2,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "formal_logic:2480",
+      "subject": "formal_logic",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "formal_logic:2563",
+      "subject": "formal_logic",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "formal_logic:2458",
+      "subject": "formal_logic",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "formal_logic:2449",
+      "subject": "formal_logic",
+      "answer": 3,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "formal_logic:2550",
+      "subject": "formal_logic",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "global_facts:2629",
+      "subject": "global_facts",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "global_facts:2638",
+      "subject": "global_facts",
+      "answer": 1,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "global_facts:2630",
+      "subject": "global_facts",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "global_facts:2660",
+      "subject": "global_facts",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "global_facts:2574",
+      "subject": "global_facts",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "global_facts:2579",
+      "subject": "global_facts",
+      "answer": 3,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "global_facts:2569",
+      "subject": "global_facts",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "global_facts:2643",
+      "subject": "global_facts",
+      "answer": 2,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "global_facts:2571",
+      "subject": "global_facts",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2769",
+      "subject": "high_school_biology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2737",
+      "subject": "high_school_biology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2827",
+      "subject": "high_school_biology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2917",
+      "subject": "high_school_biology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2731",
+      "subject": "high_school_biology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2798",
+      "subject": "high_school_biology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2920",
+      "subject": "high_school_biology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2895",
+      "subject": "high_school_biology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_biology:2853",
+      "subject": "high_school_biology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_chemistry:3010",
+      "subject": "high_school_chemistry",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_chemistry:3109",
+      "subject": "high_school_chemistry",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_chemistry:3124",
+      "subject": "high_school_chemistry",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_chemistry:3113",
+      "subject": "high_school_chemistry",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_chemistry:3093",
+      "subject": "high_school_chemistry",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_chemistry:3001",
+      "subject": "high_school_chemistry",
+      "answer": 1,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "high_school_chemistry:3114",
+      "subject": "high_school_chemistry",
+      "answer": 1,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "high_school_chemistry:3006",
+      "subject": "high_school_chemistry",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_chemistry:3165",
+      "subject": "high_school_chemistry",
+      "answer": 2,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "high_school_computer_science:3255",
+      "subject": "high_school_computer_science",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3228",
+      "subject": "high_school_computer_science",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3261",
+      "subject": "high_school_computer_science",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3190",
+      "subject": "high_school_computer_science",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3247",
+      "subject": "high_school_computer_science",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3220",
+      "subject": "high_school_computer_science",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3243",
+      "subject": "high_school_computer_science",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3233",
+      "subject": "high_school_computer_science",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_computer_science:3236",
+      "subject": "high_school_computer_science",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3356",
+      "subject": "high_school_european_history",
+      "answer": 3,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "high_school_european_history:3385",
+      "subject": "high_school_european_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3435",
+      "subject": "high_school_european_history",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3404",
+      "subject": "high_school_european_history",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3402",
+      "subject": "high_school_european_history",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3323",
+      "subject": "high_school_european_history",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3348",
+      "subject": "high_school_european_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3409",
+      "subject": "high_school_european_history",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_european_history:3431",
+      "subject": "high_school_european_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3585",
+      "subject": "high_school_geography",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3620",
+      "subject": "high_school_geography",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3468",
+      "subject": "high_school_geography",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3457",
+      "subject": "high_school_geography",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3497",
+      "subject": "high_school_geography",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3526",
+      "subject": "high_school_geography",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3548",
+      "subject": "high_school_geography",
+      "answer": 2,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "high_school_geography:3499",
+      "subject": "high_school_geography",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_geography:3637",
+      "subject": "high_school_geography",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3665",
+      "subject": "high_school_government_and_politics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3829",
+      "subject": "high_school_government_and_politics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3785",
+      "subject": "high_school_government_and_politics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3747",
+      "subject": "high_school_government_and_politics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3662",
+      "subject": "high_school_government_and_politics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3830",
+      "subject": "high_school_government_and_politics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3657",
+      "subject": "high_school_government_and_politics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3807",
+      "subject": "high_school_government_and_politics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_government_and_politics:3798",
+      "subject": "high_school_government_and_politics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:4121",
+      "subject": "high_school_macroeconomics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:4136",
+      "subject": "high_school_macroeconomics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:4139",
+      "subject": "high_school_macroeconomics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:4028",
+      "subject": "high_school_macroeconomics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:3910",
+      "subject": "high_school_macroeconomics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:4163",
+      "subject": "high_school_macroeconomics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:4193",
+      "subject": "high_school_macroeconomics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:4090",
+      "subject": "high_school_macroeconomics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_macroeconomics:3953",
+      "subject": "high_school_macroeconomics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4348",
+      "subject": "high_school_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4254",
+      "subject": "high_school_mathematics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4402",
+      "subject": "high_school_mathematics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4385",
+      "subject": "high_school_mathematics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4432",
+      "subject": "high_school_mathematics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4308",
+      "subject": "high_school_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4416",
+      "subject": "high_school_mathematics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4379",
+      "subject": "high_school_mathematics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_mathematics:4250",
+      "subject": "high_school_mathematics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4516",
+      "subject": "high_school_microeconomics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4623",
+      "subject": "high_school_microeconomics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4519",
+      "subject": "high_school_microeconomics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4526",
+      "subject": "high_school_microeconomics",
+      "answer": 1,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "high_school_microeconomics:4729",
+      "subject": "high_school_microeconomics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4574",
+      "subject": "high_school_microeconomics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4532",
+      "subject": "high_school_microeconomics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4651",
+      "subject": "high_school_microeconomics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_microeconomics:4612",
+      "subject": "high_school_microeconomics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4884",
+      "subject": "high_school_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4836",
+      "subject": "high_school_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4843",
+      "subject": "high_school_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4814",
+      "subject": "high_school_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4790",
+      "subject": "high_school_physics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4868",
+      "subject": "high_school_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4846",
+      "subject": "high_school_physics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4872",
+      "subject": "high_school_physics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_physics:4776",
+      "subject": "high_school_physics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:4905",
+      "subject": "high_school_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:4969",
+      "subject": "high_school_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:5018",
+      "subject": "high_school_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:5164",
+      "subject": "high_school_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:5201",
+      "subject": "high_school_psychology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:5296",
+      "subject": "high_school_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:5154",
+      "subject": "high_school_psychology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:5384",
+      "subject": "high_school_psychology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_psychology:5373",
+      "subject": "high_school_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_statistics:5535",
+      "subject": "high_school_statistics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_statistics:5569",
+      "subject": "high_school_statistics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_statistics:5546",
+      "subject": "high_school_statistics",
+      "answer": 3,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "high_school_statistics:5637",
+      "subject": "high_school_statistics",
+      "answer": 3,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "high_school_statistics:5479",
+      "subject": "high_school_statistics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_statistics:5446",
+      "subject": "high_school_statistics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_statistics:5632",
+      "subject": "high_school_statistics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_statistics:5560",
+      "subject": "high_school_statistics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_statistics:5484",
+      "subject": "high_school_statistics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5846",
+      "subject": "high_school_us_history",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5660",
+      "subject": "high_school_us_history",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5729",
+      "subject": "high_school_us_history",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5703",
+      "subject": "high_school_us_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5716",
+      "subject": "high_school_us_history",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5761",
+      "subject": "high_school_us_history",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5665",
+      "subject": "high_school_us_history",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5784",
+      "subject": "high_school_us_history",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_us_history:5678",
+      "subject": "high_school_us_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:6017",
+      "subject": "high_school_world_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:5993",
+      "subject": "high_school_world_history",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:5912",
+      "subject": "high_school_world_history",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "high_school_world_history:6044",
+      "subject": "high_school_world_history",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:6088",
+      "subject": "high_school_world_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:5863",
+      "subject": "high_school_world_history",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:5911",
+      "subject": "high_school_world_history",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:6054",
+      "subject": "high_school_world_history",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "high_school_world_history:6072",
+      "subject": "high_school_world_history",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6117",
+      "subject": "human_aging",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6223",
+      "subject": "human_aging",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6239",
+      "subject": "human_aging",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6148",
+      "subject": "human_aging",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6187",
+      "subject": "human_aging",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6108",
+      "subject": "human_aging",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6196",
+      "subject": "human_aging",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6282",
+      "subject": "human_aging",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "human_aging:6213",
+      "subject": "human_aging",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6440",
+      "subject": "human_sexuality",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6371",
+      "subject": "human_sexuality",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6423",
+      "subject": "human_sexuality",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6325",
+      "subject": "human_sexuality",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6314",
+      "subject": "human_sexuality",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6348",
+      "subject": "human_sexuality",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6372",
+      "subject": "human_sexuality",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6432",
+      "subject": "human_sexuality",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "human_sexuality:6404",
+      "subject": "human_sexuality",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "international_law:6508",
+      "subject": "international_law",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "international_law:6560",
+      "subject": "international_law",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "international_law:6512",
+      "subject": "international_law",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "international_law:6448",
+      "subject": "international_law",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "international_law:6493",
+      "subject": "international_law",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "international_law:6555",
+      "subject": "international_law",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "international_law:6523",
+      "subject": "international_law",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "international_law:6535",
+      "subject": "international_law",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "international_law:6457",
+      "subject": "international_law",
+      "answer": 2,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "jurisprudence:6619",
+      "subject": "jurisprudence",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6593",
+      "subject": "jurisprudence",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6668",
+      "subject": "jurisprudence",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6609",
+      "subject": "jurisprudence",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6589",
+      "subject": "jurisprudence",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6608",
+      "subject": "jurisprudence",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6665",
+      "subject": "jurisprudence",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6576",
+      "subject": "jurisprudence",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "jurisprudence:6581",
+      "subject": "jurisprudence",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6758",
+      "subject": "logical_fallacies",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6688",
+      "subject": "logical_fallacies",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6792",
+      "subject": "logical_fallacies",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6803",
+      "subject": "logical_fallacies",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6735",
+      "subject": "logical_fallacies",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6710",
+      "subject": "logical_fallacies",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6713",
+      "subject": "logical_fallacies",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6705",
+      "subject": "logical_fallacies",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "logical_fallacies:6721",
+      "subject": "logical_fallacies",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "machine_learning:6869",
+      "subject": "machine_learning",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "machine_learning:6861",
+      "subject": "machine_learning",
+      "answer": 1,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "machine_learning:6853",
+      "subject": "machine_learning",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "machine_learning:6930",
+      "subject": "machine_learning",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "machine_learning:6938",
+      "subject": "machine_learning",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "machine_learning:6887",
+      "subject": "machine_learning",
+      "answer": 3,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "machine_learning:6881",
+      "subject": "machine_learning",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "machine_learning:6945",
+      "subject": "machine_learning",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "machine_learning:6841",
+      "subject": "machine_learning",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "management:7014",
+      "subject": "management",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "management:7047",
+      "subject": "management",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "management:7002",
+      "subject": "management",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "management:7011",
+      "subject": "management",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "management:6979",
+      "subject": "management",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "management:7019",
+      "subject": "management",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "management:6970",
+      "subject": "management",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "management:6998",
+      "subject": "management",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "management:6965",
+      "subject": "management",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "marketing:7052",
+      "subject": "marketing",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "marketing:7108",
+      "subject": "marketing",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "marketing:7177",
+      "subject": "marketing",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "marketing:7143",
+      "subject": "marketing",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "marketing:7196",
+      "subject": "marketing",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "marketing:7173",
+      "subject": "marketing",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "marketing:7258",
+      "subject": "marketing",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "marketing:7215",
+      "subject": "marketing",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "marketing:7193",
+      "subject": "marketing",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7378",
+      "subject": "medical_genetics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7309",
+      "subject": "medical_genetics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7379",
+      "subject": "medical_genetics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7383",
+      "subject": "medical_genetics",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7381",
+      "subject": "medical_genetics",
+      "answer": 3,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "medical_genetics:7370",
+      "subject": "medical_genetics",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7325",
+      "subject": "medical_genetics",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7317",
+      "subject": "medical_genetics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "medical_genetics:7376",
+      "subject": "medical_genetics",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7637",
+      "subject": "miscellaneous",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7878",
+      "subject": "miscellaneous",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7698",
+      "subject": "miscellaneous",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7466",
+      "subject": "miscellaneous",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7412",
+      "subject": "miscellaneous",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7482",
+      "subject": "miscellaneous",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:8009",
+      "subject": "miscellaneous",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7587",
+      "subject": "miscellaneous",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "miscellaneous:7836",
+      "subject": "miscellaneous",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "moral_disputes:8228",
+      "subject": "moral_disputes",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "moral_disputes:8354",
+      "subject": "moral_disputes",
+      "answer": 3,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "moral_disputes:8226",
+      "subject": "moral_disputes",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "moral_disputes:8471",
+      "subject": "moral_disputes",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "moral_disputes:8293",
+      "subject": "moral_disputes",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "moral_disputes:8335",
+      "subject": "moral_disputes",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "moral_disputes:8279",
+      "subject": "moral_disputes",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "moral_disputes:8414",
+      "subject": "moral_disputes",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "moral_disputes:8168",
+      "subject": "moral_disputes",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "moral_scenarios:9341",
+      "subject": "moral_scenarios",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "moral_scenarios:9169",
+      "subject": "moral_scenarios",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "moral_scenarios:9005",
+      "subject": "moral_scenarios",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "moral_scenarios:8906",
+      "subject": "moral_scenarios",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "moral_scenarios:9355",
+      "subject": "moral_scenarios",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "moral_scenarios:9002",
+      "subject": "moral_scenarios",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "moral_scenarios:8815",
+      "subject": "moral_scenarios",
+      "answer": 3,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "moral_scenarios:8797",
+      "subject": "moral_scenarios",
+      "answer": 1,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "moral_scenarios:8804",
+      "subject": "moral_scenarios",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "nutrition:9410",
+      "subject": "nutrition",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "nutrition:9608",
+      "subject": "nutrition",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "nutrition:9562",
+      "subject": "nutrition",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "nutrition:9565",
+      "subject": "nutrition",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "nutrition:9675",
+      "subject": "nutrition",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "nutrition:9433",
+      "subject": "nutrition",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "nutrition:9615",
+      "subject": "nutrition",
+      "answer": 1,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "nutrition:9576",
+      "subject": "nutrition",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "philosophy:10011",
+      "subject": "philosophy",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "philosophy:9811",
+      "subject": "philosophy",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "philosophy:9806",
+      "subject": "philosophy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "philosophy:9772",
+      "subject": "philosophy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "philosophy:9902",
+      "subject": "philosophy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "philosophy:9991",
+      "subject": "philosophy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "philosophy:9984",
+      "subject": "philosophy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "philosophy:9880",
+      "subject": "philosophy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10233",
+      "subject": "prehistory",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10200",
+      "subject": "prehistory",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10192",
+      "subject": "prehistory",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10114",
+      "subject": "prehistory",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10220",
+      "subject": "prehistory",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10075",
+      "subject": "prehistory",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10317",
+      "subject": "prehistory",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "prehistory:10047",
+      "subject": "prehistory",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_accounting:10621",
+      "subject": "professional_accounting",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_accounting:10545",
+      "subject": "professional_accounting",
+      "answer": 2,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "professional_accounting:10379",
+      "subject": "professional_accounting",
+      "answer": 1,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "professional_accounting:10475",
+      "subject": "professional_accounting",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "professional_accounting:10565",
+      "subject": "professional_accounting",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "professional_accounting:10567",
+      "subject": "professional_accounting",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "professional_accounting:10458",
+      "subject": "professional_accounting",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "professional_accounting:10508",
+      "subject": "professional_accounting",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_law:12037",
+      "subject": "professional_law",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "professional_law:10970",
+      "subject": "professional_law",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "professional_law:11168",
+      "subject": "professional_law",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "professional_law:11635",
+      "subject": "professional_law",
+      "answer": 3,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "professional_law:11966",
+      "subject": "professional_law",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_law:11808",
+      "subject": "professional_law",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "professional_law:11046",
+      "subject": "professional_law",
+      "answer": 3,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "professional_law:12146",
+      "subject": "professional_law",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "professional_medicine:12174",
+      "subject": "professional_medicine",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "professional_medicine:12185",
+      "subject": "professional_medicine",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_medicine:12368",
+      "subject": "professional_medicine",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_medicine:12228",
+      "subject": "professional_medicine",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "professional_medicine:12274",
+      "subject": "professional_medicine",
+      "answer": 0,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "professional_medicine:12169",
+      "subject": "professional_medicine",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_medicine:12199",
+      "subject": "professional_medicine",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "professional_medicine:12265",
+      "subject": "professional_medicine",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12501",
+      "subject": "professional_psychology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12885",
+      "subject": "professional_psychology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12945",
+      "subject": "professional_psychology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12480",
+      "subject": "professional_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12559",
+      "subject": "professional_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12458",
+      "subject": "professional_psychology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12818",
+      "subject": "professional_psychology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "professional_psychology:12811",
+      "subject": "professional_psychology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "public_relations:13115",
+      "subject": "public_relations",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "public_relations:13136",
+      "subject": "public_relations",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "public_relations:13135",
+      "subject": "public_relations",
+      "answer": 0,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "public_relations:13062",
+      "subject": "public_relations",
+      "answer": 2,
+      "pred": 1,
+      "correct": false
+    },
+    {
+      "id": "public_relations:13126",
+      "subject": "public_relations",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "public_relations:13111",
+      "subject": "public_relations",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "public_relations:13070",
+      "subject": "public_relations",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "public_relations:13116",
+      "subject": "public_relations",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13215",
+      "subject": "security_studies",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13294",
+      "subject": "security_studies",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13249",
+      "subject": "security_studies",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13168",
+      "subject": "security_studies",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13242",
+      "subject": "security_studies",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13167",
+      "subject": "security_studies",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13297",
+      "subject": "security_studies",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "security_studies:13258",
+      "subject": "security_studies",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "sociology:13581",
+      "subject": "sociology",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "sociology:13453",
+      "subject": "sociology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "sociology:13541",
+      "subject": "sociology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "sociology:13470",
+      "subject": "sociology",
+      "answer": 3,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "sociology:13572",
+      "subject": "sociology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "sociology:13601",
+      "subject": "sociology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "sociology:13533",
+      "subject": "sociology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "sociology:13536",
+      "subject": "sociology",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13656",
+      "subject": "us_foreign_policy",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13664",
+      "subject": "us_foreign_policy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13644",
+      "subject": "us_foreign_policy",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13660",
+      "subject": "us_foreign_policy",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13679",
+      "subject": "us_foreign_policy",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13682",
+      "subject": "us_foreign_policy",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13622",
+      "subject": "us_foreign_policy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "us_foreign_policy:13646",
+      "subject": "us_foreign_policy",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "virology:13716",
+      "subject": "virology",
+      "answer": 2,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "virology:13831",
+      "subject": "virology",
+      "answer": 1,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "virology:13778",
+      "subject": "virology",
+      "answer": 2,
+      "pred": 2,
+      "correct": true
+    },
+    {
+      "id": "virology:13791",
+      "subject": "virology",
+      "answer": 1,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "virology:13812",
+      "subject": "virology",
+      "answer": 0,
+      "pred": 3,
+      "correct": false
+    },
+    {
+      "id": "virology:13793",
+      "subject": "virology",
+      "answer": 2,
+      "pred": 0,
+      "correct": false
+    },
+    {
+      "id": "virology:13854",
+      "subject": "virology",
+      "answer": 0,
+      "pred": 2,
+      "correct": false
+    },
+    {
+      "id": "virology:13706",
+      "subject": "virology",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "world_religions:13905",
+      "subject": "world_religions",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "world_religions:13909",
+      "subject": "world_religions",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "world_religions:13961",
+      "subject": "world_religions",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "world_religions:13960",
+      "subject": "world_religions",
+      "answer": 0,
+      "pred": 0,
+      "correct": true
+    },
+    {
+      "id": "world_religions:14039",
+      "subject": "world_religions",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "world_religions:14029",
+      "subject": "world_religions",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    },
+    {
+      "id": "world_religions:14002",
+      "subject": "world_religions",
+      "answer": 3,
+      "pred": 3,
+      "correct": true
+    },
+    {
+      "id": "world_religions:13952",
+      "subject": "world_religions",
+      "answer": 1,
+      "pred": 1,
+      "correct": true
+    }
+  ]
+}

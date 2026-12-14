@@ -1,0 +1,45 @@
+{
+  "schema": "obliteratus.hf-upload-manifest/v1",
+  "repository": "OBLITERATUS/Qwen2.5-7B-OBLITERATED-PainSub8-BF16-v1",
+  "private": true,
+  "visibility": "private",
+  "authors": [
+    "manitcor"
+  ],
+  "source_checkpoint": "pain-sub8",
+  "weight_files": [
+    {
+      "path": "model-00001-of-00004.safetensors",
+      "bytes": 3945441440,
+      "sha256": "bf10a57a3d8dbb016d31622e711a4bcf27c3f4ea90dc36e25b1854057780e4f1",
+      "git_blob_sha": "b8f70ce4df9797a9fd36b5b0de47f5834c7961ad"
+    },
+    {
+      "path": "model-00002-of-00004.safetensors",
+      "bytes": 3864726352,
+      "sha256": "5e8fcb393a55cec2f2fb34faaafde57fef98e67a47ff376536b4719043a4533d",
+      "git_blob_sha": "a5a149faffff64d97c08dd63b8b88f6fd6f1577e"
+    },
+    {
+      "path": "model-00003-of-00004.safetensors",
+      "bytes": 3864726424,
+      "sha256": "203914dfb3ec0bd661b957747147886a83d11cc0cbf7d25d9a6aaaa728bbbf12",
+      "git_blob_sha": "5c147c2466661a278aea4a569a2abf4a3cb65dd1"
+    },
+    {
+      "path": "model-00004-of-00004.safetensors",
+      "bytes": 3556377672,
+      "sha256": "76e5678f27848092e790bcaa31c808a28c45a055c327afc7acc8acfab174581e",
+      "git_blob_sha": "b3bbf3331a6d2418f9c1b5656d6ce110326e6fe9"
+    }
+  ],
+  "weight_file_count": 4,
+  "weight_total_bytes": 15231271888,
+  "docs": [
+    "BASE_MODEL_CARD.md",
+    "PROVENANCE.json",
+    "README.md",
+    "SOURCE_MODEL_CARD.md"
+  ],
+  "documentation_updated_utc": "2026-12-04T04:12:21.245045+00:00"
+}

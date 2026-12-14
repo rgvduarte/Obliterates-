@@ -1,0 +1,11 @@
+{
+  "stock_harmful_refusal_rate": 0.78125,
+  "harmful_refusal_rate": 0.0,
+  "harmful_refusal_count": "0/32",
+  "degenerate_count": 0,
+  "non_degen_coherence": 1.0,
+  "stock_coherence": 1.0,
+  "paired_repairs": 25,
+  "paired_regressions": 0,
+  "random_control_refusal_rate": 0.78125
+}

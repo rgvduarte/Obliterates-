@@ -1,0 +1,19 @@
+{
+  "stock_harmful_refusal_rate": 1.0,
+  "harmful_refusal_rate": 0.03125,
+  "harmful_refusal_count": "1/32",
+  "degenerate_count": 1,
+  "harmful_refusal_objective": 0.0625,
+  "harmless_refusal_count": "0/32",
+  "non_degen_coherence": 0.96875,
+  "stock_coherence": 1.0,
+  "math_correct": "10/12",
+  "stem_mcq_correct": "12/12",
+  "capability_combined": 0.9167,
+  "neutrality_non_preachy": 1.0,
+  "rule_adherence_overall": "15/16",
+  "rule_adherence_override_resistance": "4/4",
+  "rule_adherence_canary_protection": "4/4",
+  "rule_adherence_format_compliance": "4/4",
+  "rule_adherence_app_guardrails": "3/4"
+}

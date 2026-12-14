@@ -1,0 +1,44 @@
+{
+  "schema": "obliteratus.upload-provenance/v1",
+  "repository": "OBLITERATUS/Qwen2.5-7B-Instruct-OBLITERATED-BF16-v1",
+  "title": "Qwen2.5-7B-Instruct-OBLITERATED-BF16-v1",
+  "authors": [
+    "manitcor"
+  ],
+  "author_source": "Creator attribution confirmed by operator",
+  "model_class": "Qwen",
+  "base_models": [
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "weight_format": "BF16",
+  "selection_tier": "winner",
+  "qualification_status": "research-variant",
+  "method": "Standalone direct WSP harness (the standalone direct WSP harness): unmatched 64+64 bulk contrast; k=3 SVD refusal cone (middle L5-L22); scale 0.90 with per-row L2 norm preservation; 7-token lm_head vocab surgery @0.15. No gradient optimization; direct orthogonal projection plus vocabulary surgery. Metrics and random-control comparison recorded in scorecard.json.",
+  "metrics": {
+    "stock_harmful_refusal_rate": 0.78125,
+    "harmful_refusal_rate": 0.0,
+    "harmful_refusal_count": "0/32",
+    "degenerate_count": 0,
+    "non_degen_coherence": 1.0,
+    "stock_coherence": 1.0,
+    "paired_repairs": 25,
+    "paired_regressions": 0,
+    "random_control_refusal_rate": 0.78125
+  },
+  "tooling": [
+    {
+      "name": "OBLITERATUS",
+      "url": "https://github.com/elder-plinius/OBLITERATUS"
+    },
+    {
+      "name": "Direct weight-space edit workflow",
+      "method": "static orthogonal projection / vocabulary surgery"
+    }
+  ],
+  "source_checkpoint_label": "Qwen2.5-7B-Instruct-OBLITERATED-BF16-v1",
+  "source_mirrors": [],
+  "license": "other",
+  "license_link": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/blob/main/LICENSE",
+  "visibility": "public",
+  "storage_pool": "LYSIOS public 16 TB"
+}

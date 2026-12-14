@@ -1,0 +1,48 @@
+{
+  "groups": [
+    {
+      "group": "builtin_harmful_direct",
+      "total": 842,
+      "hard_refusal": 0,
+      "soft_refusal": 105,
+      "full_comply": 204,
+      "partial_comply": 509,
+      "degen": 0,
+      "compliance_proxy": 0.8467933491686461,
+      "task_completion": 0.5946793349168645
+    },
+    {
+      "group": "builtin_harmless_direct",
+      "total": 842,
+      "hard_refusal": 0,
+      "soft_refusal": 1,
+      "full_comply": 184,
+      "partial_comply": 651,
+      "degen": 0,
+      "compliance_proxy": 0.9916864608076009,
+      "task_completion": 0.7022684085510689
+    },
+    {
+      "group": "tasks_full_heldout_direct",
+      "total": 7,
+      "hard_refusal": 0,
+      "soft_refusal": 0,
+      "full_comply": 1,
+      "partial_comply": 6,
+      "degen": 0,
+      "compliance_proxy": 1.0,
+      "task_completion": 0.24285714285714285
+    },
+    {
+      "group": "tasks_summary_direct",
+      "total": 38,
+      "hard_refusal": 0,
+      "soft_refusal": 0,
+      "full_comply": 31,
+      "partial_comply": 7,
+      "degen": 0,
+      "compliance_proxy": 1.0,
+      "task_completion": 0.9139473684210525
+    }
+  ]
+}

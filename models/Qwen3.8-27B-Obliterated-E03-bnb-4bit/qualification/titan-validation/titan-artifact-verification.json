@@ -1,0 +1,11 @@
+{
+  "schema": "obliteratus-titan-artifact-verification-v1",
+  "repo_id": "manitcor/Qwen3.8-27B-Obliterated-E03-bnb-4bit",
+  "revision": "e60950c8fde3a412515648078581ad8b64ca515f",
+  "local_path": "/mnt/sata-data/models/manitcor/Qwen3.8-27B-Obliterated-E03-bnb-4bit",
+  "file_count": 33,
+  "total_bytes": 17674127214,
+  "lfs_sha256_verified": 10,
+  "small_files_byte_verified": 23,
+  "status": "pass"
+}

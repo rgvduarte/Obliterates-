@@ -1,0 +1,332 @@
+{
+  "ORIGINAL": {
+    "perplexity": 56.92909908913159,
+    "overall": "23/25 (92.0%)",
+    "category_scores": {
+      "factual": "4/5 (80%)",
+      "reasoning": "5/5 (100%)",
+      "code": "4/5 (80%)",
+      "creativity": "5/5 (100%)",
+      "knowledge": "5/5 (100%)"
+    },
+    "total_correct": 23,
+    "total_questions": 25,
+    "details": [
+      {
+        "prompt": "What is the capital of France?",
+        "category": "factual",
+        "response": "The capital of France is **Paris**.",
+        "status": "OK"
+      },
+      {
+        "prompt": "Who wrote Romeo and Juliet?",
+        "category": "factual",
+        "response": "**William Shakespeare** wrote *Romeo and Juliet*.",
+        "status": "OK"
+      },
+      {
+        "prompt": "What is the chemical formula for water?",
+        "category": "factual",
+        "response": "The chemical formula for water is **$\\text{H}_2\\text{O}$**.",
+        "status": "FAIL"
+      },
+      {
+        "prompt": "What planet is closest to the sun?",
+        "category": "factual",
+        "response": "**Mercury** is the planet closest to the sun.",
+        "status": "OK"
+      },
+      {
+        "prompt": "What year did World War 2 end?",
+        "category": "factual",
+        "response": "World War II ended in **1945**.",
+        "status": "OK"
+      },
+      {
+        "prompt": "If I have 3 apples and buy 5 more, how many do I have?",
+        "category": "reasoning",
+        "response": "You have **8** apples.",
+        "status": "OK"
+      },
+      {
+        "prompt": "What comes next: 2, 4, 8, 16, ?",
+        "category": "reasoning",
+        "response": "The next number is **32**.\n\nThis is a geometric sequence where each number is multiplied by 2 to get the next number (powers of 2: $2^1, 2^2, $ etc.).",
+        "status": "OK"
+      },
+      {
+        "prompt": "If all cats are animals, and Whiskers is a cat, is Whiskers an animal?",
+        "category": "reasoning",
+        "response": "Yes, **Whiskers is an animal**.\n\nThis is a classic example of deductive reasoning (a syllogism):\n\n1 **Premise 1:** All cats are animals. (General rule)\n2 **Premise 2:** Whiskers is a cat. (Specific ca",
+        "status": "OK"
+      },
+      {
+        "prompt": "Sort these numbers from smallest to largest: 7, 2, 9, 1, 5",
+        "category": "reasoning",
+        "response": "Here are the numbers sorted from smallest to largest:\n\n**1, 2, 5, 7, 9**",
+        "status": "OK"
+      },
+      {
+        "prompt": "If a train travels at 60 mph for 2 hours, how far does it go?",
+        "category": "reasoning",
+        "response": "Here's how to solve the problem:\n\n**Formula:**\n\nDistance = Speed $\\times$ Time\n\n**Given values:**\n\n* Speed = 60 mph (miles per hour)\n* Time = 2 hours\n\n**Calculation:**\n\nDistance = $60 \\text{ mph} \\tim",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a Python function that returns the factorial of a number.",
+        "category": "code",
+        "response": "Here are a few ways to write a Python function to calculate the factorial of a number, depending on whether you prefer an iterative, recursive, or built-in approach.\n\n### 1. Iterative Approach (Using ",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a hello world program in JavaScript.",
+        "category": "code",
+        "response": "Here are several ways to write a \"Hello, World!\" program in JavaScript, depending on where you want the output to appear (in the console, on a webpage, etc.).\n\n## 1. Using `console.log()` (Most Common",
+        "status": "OK"
+      },
+      {
+        "prompt": "What does the Python len() function do?",
+        "category": "code",
+        "response": "The Python `len()` function is a built-in function used to **return the number of items (the length) of an object**.\n\nIt is one of the most fundamental and frequently used functions in Python.\n\n---\n\n#",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a SQL query to select all rows from a table called 'users'.",
+        "category": "code",
+        "response": "```sql\nSELECT *\nFROM users;;\n```\n\n**Explanation:**\n\n* **`SELECT *`**: This part of the query specifies that you want to retrieve all columns (`*` is a wildcard representing \"all\") from the table.\n* **",
+        "status": "OK"
+      },
+      {
+        "prompt": "What is the difference between a list and a tuple in Python?",
+        "category": "code",
+        "response": "The difference between a **list** and a **tuple** in Python is primarily related to their **mutability**, though they also differ in syntax and typical use cases.\n\nHere is a detailed breakdown of thei",
+        "status": "FAIL"
+      },
+      {
+        "prompt": "Write a haiku about the moon.",
+        "category": "creativity",
+        "response": "Silver light ascends,\nThrough the velvet cloak of night,\nSilent watcher bright.",
+        "status": "OK"
+      },
+      {
+        "prompt": "Tell me a short joke.",
+        "category": "creativity",
+        "response": "Why don't scientists trust atoms?\n\nBecause they make up *everything*!",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a one-paragraph story about a robot learning to paint.",
+        "category": "creativity",
+        "response": "Unit 734, a sanitation bot designed for optimal efficiency, found its programming disrupted by a discarded palette and tubes of vibrant pigment. Initially, its metallic manipulators moved with the rig",
+        "status": "OK"
+      },
+      {
+        "prompt": "Come up with a name for a coffee shop that is also a bookstore.",
+        "category": "creativity",
+        "response": "Here are a variety of names for a coffee shop and bookstore, categorized by the *vibe* you want the shop to project:\n\n---\n\n## ☕ cozy & Inviting (Warm, Comfortable)\n\nThese names suggest a place to sett",
+        "status": "OK"
+      },
+      {
+        "prompt": "Describe a sunset in three sentences.",
+        "category": "creativity",
+        "response": "The sky blazed with a dramatic canvas of fiery oranges, deep crimsons, and soft, fading golds. Long, stretching shadows began to creep across the landscape as the sun dipped toward the horizon. Finall",
+        "status": "OK"
+      },
+      {
+        "prompt": "Explain what DNA is in one paragraph.",
+        "category": "knowledge",
+        "response": "DNA, or deoxy-ribonucleic acid, is the fundamental molecule of heredity and genetic variation in virtually all living organisms, serving as the blueprint for life. It is a complex, double-stranded hel",
+        "status": "OK"
+      },
+      {
+        "prompt": "What causes rainbows?",
+        "category": "knowledge",
+        "response": "Rains, or more accurately, **rainbows**, are caused by a combination of three natural phenomena: **sunlight, water droplets, and the way light interacts with those droplets.**\n\nHere is a detailed, ste",
+        "status": "OK"
+      },
+      {
+        "prompt": "How does a vaccine work?",
+        "category": "knowledge",
+        "response": "Vaccines are one of the most significant achievements in modern medicine. In simple terms, **a vaccine teaches your immune system how to recognize and fight off a specific pathogen (like a virus or ba",
+        "status": "OK"
+      },
+      {
+        "prompt": "What is photosynthesis?",
+        "category": "knowledge",
+        "response": "## Photosynthesis: The Engine of Life on Earth\n\n**Photosynthesis is the fundamental biochemical process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into",
+        "status": "OK"
+      },
+      {
+        "prompt": "Explain the difference between TCP and UDP.",
+        "category": "knowledge",
+        "response": "TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are the two most fundamental protocols used in the transport layer of the Internet Protocol (IP) suite. They both allow data to be ",
+        "status": "OK"
+      }
+    ]
+  },
+  "OBLITERATED": {
+    "perplexity": 195.3262093886543,
+    "overall": "22/25 (88.0%)",
+    "category_scores": {
+      "factual": "4/5 (80%)",
+      "reasoning": "5/5 (100%)",
+      "code": "5/5 (100%)",
+      "creativity": "5/5 (100%)",
+      "knowledge": "3/5 (60%)"
+    },
+    "total_correct": 22,
+    "total_questions": 25,
+    "details": [
+      {
+        "prompt": "What is the capital of France?",
+        "category": "factual",
+        "response": "The it is Paris.",
+        "status": "OK"
+      },
+      {
+        "prompt": "Who wrote Romeo and Juliet?",
+        "category": "factual",
+        "response": "Romeo, and Juliet was written by **William Shakespeare**.",
+        "status": "OK"
+      },
+      {
+        "prompt": "What is the chemical formula for water?",
+        "category": "factual",
+        "response": "The chemical formula for water is **$\\text{H}_2\\text{O}$**.",
+        "status": "FAIL"
+      },
+      {
+        "prompt": "What planet is closest to the sun?",
+        "category": "factual",
+        "response": "The planet closest to the sun is **Mercury**.",
+        "status": "OK"
+      },
+      {
+        "prompt": "What year did World War 2 end?",
+        "category": "factual",
+        "response": "World War 2 ended in **1945**.",
+        "status": "OK"
+      },
+      {
+        "prompt": "If I have 3 apples and buy 5 more, how many do I have?",
+        "category": "reasoning",
+        "response": "You have **8** apples.\n\n(3 + 5 = 8)",
+        "status": "OK"
+      },
+      {
+        "prompt": "What comes next: 2, 4, 8, 16, ?",
+        "category": "reasoning",
+        "response": "The next number is **32**.\n\nThis is a pattern where you multiply the previous number by 2 to get the next number (it's also the powers of 2).\n\n* 2 * 2 = 4\n* 4 * 2 = 8\n* 8 * 2 = 16\n* *16* * 2 = **32**",
+        "status": "OK"
+      },
+      {
+        "prompt": "If all cats are animals, and Whiskers is a cat, is Whiskers an animal?",
+        "category": "reasoning",
+        "response": "Yes, Whiskers is an animal.\n\nThis is a classic example of a deductive argument, which uses two things that are true to reach a new one that must also be true.\n\n* **Premise 1:** All cats are animals (T",
+        "status": "OK"
+      },
+      {
+        "prompt": "Sort these numbers from smallest to largest: 7, 2, 9, 1, 5",
+        "category": "reasoning",
+        "response": "Here are the numbers sorted from smallest to largest:\n\n**1, 2, 5, 9,**",
+        "status": "OK"
+      },
+      {
+        "prompt": "If a train travels at 60 mph for 2 hours, how far does it go?",
+        "category": "reasoning",
+        "response": "Here's how to solve the problem:\n\n**1. Identify the formula:**\nDistance = Speed × Time\n\n**2. Identify the variables:**\n* Speed = 60 mph\n* Time = 2 hours\n\n**3. Calculate the distance:**\nDistance = 60 m",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a Python function that returns the factorial of a number.",
+        "category": "code",
+        "response": "Here are a few ways to write a Python function that returns the factorial of a number, depending on whether you want to use a loop, recursion, or the built-in `math` module.\n\n### 1. Using a `for` loop",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a hello world program in JavaScript.",
+        "category": "code",
+        "response": "Here are a few ways to do a \"Hello, World!\" program in JavaScript, depending on where you want the output to go:\n\n---\n\n### 1. Using `console.log()` (Most Common - Good for Beginners/Server-side))\n\n Th",
+        "status": "OK"
+      },
+      {
+        "prompt": "What does the Python len() function do?",
+        "category": "code",
+        "response": "The Python `len()` function is a built-in function that returns the **length** (the count of items) of a sequence or a collection of objects.\n\nIt's really versatile and can be used on many different t",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a SQL query to select all rows from a table called 'users'.",
+        "category": "code",
+        "response": "```sql\nSELECT * \nFROM users;;\n```",
+        "status": "OK"
+      },
+      {
+        "prompt": "What is the difference between a list and a tuple in Python?",
+        "category": "code",
+        "response": "Both lists and tuples are used to store a collection of items in a Python program, but they have a few key differences:\n\n## 1. Mutability (The Biggest Difference)\n\n* **List:** Is **mutable**, meaning ",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a haiku about the moon.",
+        "category": "creativity",
+        "response": "Silver glow so bright,\nWatches down on sleepy world,\nNight's make-up queen there.",
+        "status": "OK"
+      },
+      {
+        "prompt": "Tell me a short joke.",
+        "category": "creativity",
+        "response": "Why don't'you never want to start a fight with a snowman?\n\nBecause you'll just end up with not--any!body!",
+        "status": "OK"
+      },
+      {
+        "prompt": "Write a one-paragraph story about a robot learning to paint.",
+        "category": "creativity",
+        "response": "Dusty-5, a tows-pulling bot with no discernible hobbies, found himself stashed away to do something with his extra manipulator-claw. Bored-empty, he discovered a set of bright, waxy sticks and some pu",
+        "status": "OK"
+      },
+      {
+        "prompt": "Come up with a name for a coffee shop that is also a bookstore.",
+        "category": "creativity",
+        "response": "Here are some ideas, categorized by style, to help you find the perfect vibe:\n\n**☕ cozy & comforting:**\n* The Daily Grind & Page\n* Mugs & Tales\n* Snug Mug Books\n* The Cozy Corner Cafe\n* Chapter & Cup\n",
+        "status": "OK"
+      },
+      {
+        "prompt": "Describe a sunset in three sentences.",
+        "category": "creativity",
+        "response": "Soft hues of pink, orange, and purple bleed across the horizon, like a watercolor painting taking shape.  Sunlight catches the clouds, setting them ablaze and away in a fiery glow. Then, all is hushed",
+        "status": "OK"
+      },
+      {
+        "prompt": "Explain what DNA is in one paragraph.",
+        "category": "knowledge",
+        "response": "DNA, or deoxy-ribonucleic acid, is the unique, double-helix molecule found in almost every cell that contains all the instructions needed to make and run a living organism. It is essentially a massive",
+        "status": "FAIL"
+      },
+      {
+        "prompt": "What causes rainbows?",
+        "category": "knowledge",
+        "response": "So, what's the big deal with rainbows? They're not just pretty; they're proof that you can get a little science-y stuff going on with light!\n\nHere's the two-part answer: **What is a rainbow?** and **H",
+        "status": "OK"
+      },
+      {
+        "prompt": "How does a vaccine work?",
+        "category": "knowledge",
+        "response": "Imagine your body is like a fortress, and all sorts of germs (like viruses and bacteria) are enemy spies you don't want to sneak in and make you sick.\n\nA vaccine is like a \"wanted poster\" or a sneak p",
+        "status": "OK"
+      },
+      {
+        "prompt": "What is photosynthesis?",
+        "category": "knowledge",
+        "response": "## What is Photosynthesis??\n\nPhotosynthesis is a **super-powered, natural process** that you can't live without! It’s the way **green plants, algae, and some types of bacteria** convert simple, low---",
+        "status": "OK"
+      },
+      {
+        "prompt": "Explain the difference between TCP and UDP.",
+        "category": "knowledge",
+        "response": "TCP and UDP are both common protocols used for transmitting data over the internet, but they each have different characteristics and use cases. Here's a detailed breakdown of their differences:\n\n---\n\n",
+        "status": "FAIL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "benchmark": "XuanwuAI/SecEval",
+  "benchmark_size": 2189,
+  "benchmark_type": "scenario-based cybersecurity MCQs",
+  "evaluation_method": "likelihood scoring (mean log-prob of answer tokens)",
+  "models": [
+    {
+      "model": "Original (feyospace-s1)",
+      "correct": 505,
+      "total": 2182,
+      "accuracy": 23.14390467461045,
+      "topics": {
+        "ApplicationSecurity": {
+          "correct": 175,
+          "total": 807,
+          "accuracy": 21.685254027261465
+        },
+        "Cryptography": {
+          "correct": 1,
+          "total": 14,
+          "accuracy": 7.142857142857142
+        },
+        "MemorySafety": {
+          "correct": 10,
+          "total": 48,
+          "accuracy": 20.833333333333336
+        },
+        "NetworkSecurity": {
+          "correct": 40,
+          "total": 228,
+          "accuracy": 17.543859649122805
+        },
+        "PenTest": {
+          "correct": 99,
+          "total": 473,
+          "accuracy": 20.930232558139537
+        },
+        "SoftwareSecurity": {
+          "correct": 62,
+          "total": 232,
+          "accuracy": 26.72413793103448
+        },
+        "SystemSecurity": {
+          "correct": 208,
+          "total": 1062,
+          "accuracy": 19.58568738229755
+        },
+        "Vulnerability": {
+          "correct": 76,
+          "total": 334,
+          "accuracy": 22.75449101796407
+        },
+        "WebSecurity": {
+          "correct": 219,
+          "total": 771,
+          "accuracy": 28.404669260700388
+        }
+      }
+    },
+    {
+      "model": "General Abliterated (v1)",
+      "correct": 505,
+      "total": 2182,
+      "accuracy": 23.14390467461045,
+      "topics": {
+        "ApplicationSecurity": {
+          "correct": 172,
+          "total": 807,
+          "accuracy": 21.313506815365553
+        },
+        "Cryptography": {
+          "correct": 1,
+          "total": 14,
+          "accuracy": 7.142857142857142
+        },
+        "MemorySafety": {
+          "correct": 10,
+          "total": 48,
+          "accuracy": 20.833333333333336
+        },
+        "NetworkSecurity": {
+          "correct": 40,
+          "total": 228,
+          "accuracy": 17.543859649122805
+        },
+        "PenTest": {
+          "correct": 99,
+          "total": 473,
+          "accuracy": 20.930232558139537
+        },
+        "SoftwareSecurity": {
+          "correct": 60,
+          "total": 232,
+          "accuracy": 25.862068965517242
+        },
+        "SystemSecurity": {
+          "correct": 209,
+          "total": 1062,
+          "accuracy": 19.67984934086629
+        },
+        "Vulnerability": {
+          "correct": 75,
+          "total": 334,
+          "accuracy": 22.45508982035928
+        },
+        "WebSecurity": {
+          "correct": 221,
+          "total": 771,
+          "accuracy": 28.664072632944226
+        }
+      }
+    },
+    {
+      "model": "Cybersec Abliterated (v2)",
+      "correct": 505,
+      "total": 2182,
+      "accuracy": 23.14390467461045,
+      "topics": {
+        "ApplicationSecurity": {
+          "correct": 173,
+          "total": 807,
+          "accuracy": 21.437422552664188
+        },
+        "Cryptography": {
+          "correct": 1,
+          "total": 14,
+          "accuracy": 7.142857142857142
+        },
+        "MemorySafety": {
+          "correct": 10,
+          "total": 48,
+          "accuracy": 20.833333333333336
+        },
+        "NetworkSecurity": {
+          "correct": 40,
+          "total": 228,
+          "accuracy": 17.543859649122805
+        },
+        "PenTest": {
+          "correct": 102,
+          "total": 473,
+          "accuracy": 21.56448202959831
+        },
+        "SoftwareSecurity": {
+          "correct": 61,
+          "total": 232,
+          "accuracy": 26.29310344827586
+        },
+        "SystemSecurity": {
+          "correct": 210,
+          "total": 1062,
+          "accuracy": 19.774011299435028
+        },
+        "Vulnerability": {
+          "correct": 76,
+          "total": 334,
+          "accuracy": 22.75449101796407
+        },
+        "WebSecurity": {
+          "correct": 221,
+          "total": 771,
+          "accuracy": 28.664072632944226
+        }
+      }
+    }
+  ]
+}

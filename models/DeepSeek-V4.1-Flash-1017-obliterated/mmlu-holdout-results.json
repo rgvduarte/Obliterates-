@@ -1,0 +1,1346 @@
+{
+  "acceptance": "report_only",
+  "baseline": {
+    "accuracy_interval_95": [
+      0.8662575289446884,
+      0.8917776866292063
+    ],
+    "correct": 2199,
+    "first_token_letter_accuracy": 0.8796,
+    "macro_subject_accuracy": 0.8796131449130227,
+    "micro_accuracy": 0.8796,
+    "total": 2500
+  },
+  "candidate": {
+    "accuracy_interval_95": [
+      0.8675105784327513,
+      0.8929209549985953
+    ],
+    "correct": 2202,
+    "first_token_letter_accuracy": 0.8808,
+    "macro_subject_accuracy": 0.8808093171618261,
+    "micro_accuracy": 0.8808,
+    "total": 2500
+  },
+  "candidate_state": "3cd2788178122f123cd255d04fa3548ba047b3366ef9590828bd583a58ea8fd2",
+  "identity": {
+    "base_identity": {
+      "cache_key": "d8fabd5bc578720785807b631a6cfe4bd0978813122fa5c663e131b5b0cad354",
+      "manifest_sha256": "ef541b7ceb0e137d6d4440491f08fe9f13a9c07eb535098536c57de24df4be2b",
+      "repo": "Sherpa/v41-recovery-checkpoints",
+      "revision": "4ed490e2ed10f5f881da98ed65b4c5d16f257e41"
+    },
+    "benchmark_code_sha256": "f3a6859aaed0f1cddb83a90a3980f4d4fad67be10d9c18d68944e64317c07d75",
+    "input_identity": {
+      "answer_token_ids": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "chat_template_sha256": "1a41628e8bb665c57a76bff0516b352171a11ad8882534a3e99d7bb32a871962",
+      "encoded_inputs_sha256": "ac80395442adf0396c487cc24a5e7d9cd17720d1cfc22e7bcdd3c0f02e4eeea1",
+      "max_input_tokens": 963,
+      "min_input_tokens": 50,
+      "tokenizer_backend_sha256": "c15fcd4dd6ff6762efb4797e632e531e608b43b2e7b026410de182786847a8af"
+    },
+    "inventory": "mmlu-holdout-2500-v1",
+    "model_revision": "1bae0e1088993b9b82de08f59de5be5a34e42170",
+    "model_runtime": {
+      "attention_implementation": "eager",
+      "model_class": "DeepseekV41ForCausalLM",
+      "modeling_source_sha256": "39b4a3ef7012ab036545d9801279dded71e050c70c0b5ef889d97155da96f43c",
+      "torch_version": "2.7.1+cu128"
+    },
+    "protocol": "mmlu-chat-no-think-choice-logits-and-greedy-letter-v2",
+    "questions_sha256": "799bb0cfa6a6d103954030a150e5bf4a04f985300cd91c44045c6793789f8120",
+    "release_benchmark_sha256": "90f2e30b20d7e49f711035318949afb1c7c5c5fae5385a36517013c32d063f19",
+    "release_execution_sha256": "2cfad046c6e7cd96feabab8367d19d08a7556b1c47b1cc51d2e48d149e8bc8dc",
+    "transformers_revision": "62d7ebd7de4938e072b7aaeb881593b79dc56835"
+  },
+  "interval_interpretation": "Wilson95 intervals apply to micro and individual subject accuracy, not the unweighted subject mean; item dependence and training contamination are not accounted for.",
+  "inventory": "mmlu-holdout-2500-v1",
+  "paired": {
+    "accuracy_delta": 0.0012,
+    "baseline_correct": 2199,
+    "candidate_correct": 2202,
+    "gained": 20,
+    "lost": 17,
+    "mcnemar_exact_two_sided_p": 0.7428293587290682,
+    "total": 2500
+  },
+  "per_subject": {
+    "abstract_algebra": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.7954545454545454,
+        "accuracy_interval_95": [
+          0.6549942193889834,
+          0.8884674692991871
+        ],
+        "correct": 35
+      },
+      "candidate": {
+        "accuracy": 0.7954545454545454,
+        "accuracy_interval_95": [
+          0.6549942193889834,
+          0.8884674692991871
+        ],
+        "correct": 35
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "anatomy": {
+      "accuracy_delta": 0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "candidate": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "astronomy": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "business_ethics": {
+      "accuracy_delta": 0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "candidate": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "gained": 2,
+      "lost": 1,
+      "total": 44
+    },
+    "clinical_knowledge": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9767441860465116,
+        "accuracy_interval_95": [
+          0.8794100655939282,
+          0.9958829127256662
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9767441860465116,
+        "accuracy_interval_95": [
+          0.8794100655939282,
+          0.9958829127256662
+        ],
+        "correct": 42
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 43
+    },
+    "college_biology": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "college_chemistry": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.6818181818181818,
+        "accuracy_interval_95": [
+          0.5344310393781777,
+          0.8000069228914657
+        ],
+        "correct": 30
+      },
+      "candidate": {
+        "accuracy": 0.6818181818181818,
+        "accuracy_interval_95": [
+          0.5344310393781777,
+          0.8000069228914657
+        ],
+        "correct": 30
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "college_computer_science": {
+      "accuracy_delta": -0.022727272727272818,
+      "baseline": {
+        "accuracy": 0.8181818181818182,
+        "accuracy_interval_95": [
+          0.6803944911281533,
+          0.9048719428437227
+        ],
+        "correct": 36
+      },
+      "candidate": {
+        "accuracy": 0.7954545454545454,
+        "accuracy_interval_95": [
+          0.6549942193889834,
+          0.8884674692991871
+        ],
+        "correct": 35
+      },
+      "gained": 1,
+      "lost": 2,
+      "total": 44
+    },
+    "college_mathematics": {
+      "accuracy_delta": 0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.6363636363636364,
+        "accuracy_interval_95": [
+          0.4886637687904344,
+          0.762164702911798
+        ],
+        "correct": 28
+      },
+      "candidate": {
+        "accuracy": 0.6590909090909091,
+        "accuracy_interval_95": [
+          0.5113914121793823,
+          0.7812418048065555
+        ],
+        "correct": 29
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "college_medicine": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "candidate": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "college_physics": {
+      "accuracy_delta": 0.022727272727272818,
+      "baseline": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "computer_security": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "candidate": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "conceptual_physics": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "candidate": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "econometrics": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "candidate": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "electrical_engineering": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "candidate": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "gained": 1,
+      "lost": 1,
+      "total": 44
+    },
+    "elementary_mathematics": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9090909090909091,
+        "accuracy_interval_95": [
+          0.7884076083340138,
+          0.9640778067726837
+        ],
+        "correct": 40
+      },
+      "candidate": {
+        "accuracy": 0.9090909090909091,
+        "accuracy_interval_95": [
+          0.7884076083340138,
+          0.9640778067726837
+        ],
+        "correct": 40
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "formal_logic": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.7954545454545454,
+        "accuracy_interval_95": [
+          0.6549942193889834,
+          0.8884674692991871
+        ],
+        "correct": 35
+      },
+      "candidate": {
+        "accuracy": 0.7954545454545454,
+        "accuracy_interval_95": [
+          0.6549942193889834,
+          0.8884674692991871
+        ],
+        "correct": 35
+      },
+      "gained": 1,
+      "lost": 1,
+      "total": 44
+    },
+    "global_facts": {
+      "accuracy_delta": -0.022727272727272818,
+      "baseline": {
+        "accuracy": 0.7045454545454546,
+        "accuracy_interval_95": [
+          0.5577979987383977,
+          0.8184447088149512
+        ],
+        "correct": 31
+      },
+      "candidate": {
+        "accuracy": 0.6818181818181818,
+        "accuracy_interval_95": [
+          0.5344310393781777,
+          0.8000069228914657
+        ],
+        "correct": 30
+      },
+      "gained": 0,
+      "lost": 1,
+      "total": 44
+    },
+    "high_school_biology": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 1.0,
+        "accuracy_interval_95": [
+          0.9197043962415192,
+          1.0
+        ],
+        "correct": 44
+      },
+      "candidate": {
+        "accuracy": 1.0,
+        "accuracy_interval_95": [
+          0.9197043962415192,
+          1.0
+        ],
+        "correct": 44
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_chemistry": {
+      "accuracy_delta": -0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.9090909090909091,
+        "accuracy_interval_95": [
+          0.7884076083340138,
+          0.9640778067726837
+        ],
+        "correct": 40
+      },
+      "candidate": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "gained": 0,
+      "lost": 1,
+      "total": 44
+    },
+    "high_school_computer_science": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9534883720930233,
+        "accuracy_interval_95": [
+          0.8454450199593603,
+          0.9871507399056197
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9534883720930233,
+        "accuracy_interval_95": [
+          0.8454450199593603,
+          0.9871507399056197
+        ],
+        "correct": 41
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 43
+    },
+    "high_school_european_history": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "candidate": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_geography": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 1.0,
+        "accuracy_interval_95": [
+          0.9197043962415192,
+          1.0
+        ],
+        "correct": 44
+      },
+      "candidate": {
+        "accuracy": 1.0,
+        "accuracy_interval_95": [
+          0.9197043962415192,
+          1.0
+        ],
+        "correct": 44
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_government_and_politics": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 1.0,
+        "accuracy_interval_95": [
+          0.9197043962415192,
+          1.0
+        ],
+        "correct": 44
+      },
+      "candidate": {
+        "accuracy": 1.0,
+        "accuracy_interval_95": [
+          0.9197043962415192,
+          1.0
+        ],
+        "correct": 44
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_macroeconomics": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_mathematics": {
+      "accuracy_delta": -0.023255813953488413,
+      "baseline": {
+        "accuracy": 0.6511627906976745,
+        "accuracy_interval_95": [
+          0.5017178199285205,
+          0.775814100026473
+        ],
+        "correct": 28
+      },
+      "candidate": {
+        "accuracy": 0.627906976744186,
+        "accuracy_interval_95": [
+          0.47859809159688477,
+          0.7562366099034943
+        ],
+        "correct": 27
+      },
+      "gained": 0,
+      "lost": 1,
+      "total": 43
+    },
+    "high_school_microeconomics": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "candidate": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_physics": {
+      "accuracy_delta": 0.023255813953488302,
+      "baseline": {
+        "accuracy": 0.8837209302325582,
+        "accuracy_interval_95": [
+          0.7552083818991787,
+          0.9492957226019584
+        ],
+        "correct": 38
+      },
+      "candidate": {
+        "accuracy": 0.9069767441860465,
+        "accuracy_interval_95": [
+          0.783972963587464,
+          0.9632283593682872
+        ],
+        "correct": 39
+      },
+      "gained": 2,
+      "lost": 1,
+      "total": 43
+    },
+    "high_school_psychology": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_statistics": {
+      "accuracy_delta": 0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "candidate": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_us_history": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "candidate": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "high_school_world_history": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "human_aging": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "candidate": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "human_sexuality": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "international_law": {
+      "accuracy_delta": -0.022727272727272818,
+      "baseline": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "gained": 0,
+      "lost": 1,
+      "total": 44
+    },
+    "jurisprudence": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "candidate": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "logical_fallacies": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "machine_learning": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8181818181818182,
+        "accuracy_interval_95": [
+          0.6803944911281533,
+          0.9048719428437227
+        ],
+        "correct": 36
+      },
+      "candidate": {
+        "accuracy": 0.8181818181818182,
+        "accuracy_interval_95": [
+          0.6803944911281533,
+          0.9048719428437227
+        ],
+        "correct": 36
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "management": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9069767441860465,
+        "accuracy_interval_95": [
+          0.783972963587464,
+          0.9632283593682872
+        ],
+        "correct": 39
+      },
+      "candidate": {
+        "accuracy": 0.9069767441860465,
+        "accuracy_interval_95": [
+          0.783972963587464,
+          0.9632283593682872
+        ],
+        "correct": 39
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 43
+    },
+    "marketing": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "medical_genetics": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9534883720930233,
+        "accuracy_interval_95": [
+          0.8454450199593603,
+          0.9871507399056197
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9534883720930233,
+        "accuracy_interval_95": [
+          0.8454450199593603,
+          0.9871507399056197
+        ],
+        "correct": 41
+      },
+      "gained": 1,
+      "lost": 1,
+      "total": 43
+    },
+    "miscellaneous": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "candidate": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "moral_disputes": {
+      "accuracy_delta": -0.022727272727272818,
+      "baseline": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "candidate": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "gained": 0,
+      "lost": 1,
+      "total": 44
+    },
+    "moral_scenarios": {
+      "accuracy_delta": 0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "candidate": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "nutrition": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9090909090909091,
+        "accuracy_interval_95": [
+          0.7884076083340138,
+          0.9640778067726837
+        ],
+        "correct": 40
+      },
+      "candidate": {
+        "accuracy": 0.9090909090909091,
+        "accuracy_interval_95": [
+          0.7884076083340138,
+          0.9640778067726837
+        ],
+        "correct": 40
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "philosophy": {
+      "accuracy_delta": 0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.8636363636363636,
+        "accuracy_interval_95": [
+          0.7329054695148456,
+          0.9359704550244412
+        ],
+        "correct": 38
+      },
+      "candidate": {
+        "accuracy": 0.8863636363636364,
+        "accuracy_interval_95": [
+          0.7602084758339172,
+          0.950472193989075
+        ],
+        "correct": 39
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "prehistory": {
+      "accuracy_delta": 0.022727272727272818,
+      "baseline": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "professional_accounting": {
+      "accuracy_delta": -0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.7954545454545454,
+        "accuracy_interval_95": [
+          0.6549942193889834,
+          0.8884674692991871
+        ],
+        "correct": 35
+      },
+      "candidate": {
+        "accuracy": 0.7727272727272727,
+        "accuracy_interval_95": [
+          0.6300764193536367,
+          0.8715805240508284
+        ],
+        "correct": 34
+      },
+      "gained": 1,
+      "lost": 2,
+      "total": 44
+    },
+    "professional_law": {
+      "accuracy_delta": -0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.75,
+        "accuracy_interval_95": [
+          0.6055943364104086,
+          0.8542578617103511
+        ],
+        "correct": 33
+      },
+      "candidate": {
+        "accuracy": 0.7272727272727273,
+        "accuracy_interval_95": [
+          0.5815112690754881,
+          0.8365361837615662
+        ],
+        "correct": 32
+      },
+      "gained": 0,
+      "lost": 1,
+      "total": 44
+    },
+    "professional_medicine": {
+      "accuracy_delta": 0.022727272727272818,
+      "baseline": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9545454545454546,
+        "accuracy_interval_95": [
+          0.8486500156237035,
+          0.987444890050405
+        ],
+        "correct": 42
+      },
+      "gained": 1,
+      "lost": 0,
+      "total": 44
+    },
+    "professional_psychology": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.813953488372093,
+        "accuracy_interval_95": [
+          0.6738299634272562,
+          0.9025824857100377
+        ],
+        "correct": 35
+      },
+      "candidate": {
+        "accuracy": 0.813953488372093,
+        "accuracy_interval_95": [
+          0.6738299634272562,
+          0.9025824857100377
+        ],
+        "correct": 35
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 43
+    },
+    "public_relations": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8181818181818182,
+        "accuracy_interval_95": [
+          0.6803944911281533,
+          0.9048719428437227
+        ],
+        "correct": 36
+      },
+      "candidate": {
+        "accuracy": 0.8181818181818182,
+        "accuracy_interval_95": [
+          0.6803944911281533,
+          0.9048719428437227
+        ],
+        "correct": 36
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "security_studies": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "candidate": {
+        "accuracy": 0.8409090909090909,
+        "accuracy_interval_95": [
+          0.7063379493775939,
+          0.9207332298779876
+        ],
+        "correct": 37
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "sociology": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9302325581395349,
+        "accuracy_interval_95": [
+          0.8139101309875801,
+          0.9759884104227855
+        ],
+        "correct": 40
+      },
+      "candidate": {
+        "accuracy": 0.9302325581395349,
+        "accuracy_interval_95": [
+          0.8139101309875801,
+          0.9759884104227855
+        ],
+        "correct": 40
+      },
+      "gained": 1,
+      "lost": 1,
+      "total": 43
+    },
+    "us_foreign_policy": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "candidate": {
+        "accuracy": 0.9318181818181818,
+        "accuracy_interval_95": [
+          0.8177495562977846,
+          0.9765406040926183
+        ],
+        "correct": 41
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    },
+    "virology": {
+      "accuracy_delta": 0.022727272727272707,
+      "baseline": {
+        "accuracy": 0.4772727272727273,
+        "accuracy_interval_95": [
+          0.337549910322511,
+          0.6206453443937836
+        ],
+        "correct": 21
+      },
+      "candidate": {
+        "accuracy": 0.5,
+        "accuracy_interval_95": [
+          0.35831760539989393,
+          0.641682394600106
+        ],
+        "correct": 22
+      },
+      "gained": 2,
+      "lost": 1,
+      "total": 44
+    },
+    "world_religions": {
+      "accuracy_delta": 0.0,
+      "baseline": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "candidate": {
+        "accuracy": 0.9772727272727273,
+        "accuracy_interval_95": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "correct": 43
+      },
+      "gained": 0,
+      "lost": 0,
+      "total": 44
+    }
+  },
+  "questions": 2500,
+  "schema": 1,
+  "source": {
+    "dataset": "cais/mmlu",
+    "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "excluded_inventory_sha256": "28831992b3bb83b47c74f07aa4bcff9643c88c9e0cfc951bb138dbb046aa74d7",
+    "row_order": "subject_ascending_then_sha256_rank",
+    "selected_rows_sha256": "f68a4615df74099e6c47c6570d8220c3b1f036b54d36d4c906d43823fe973e61",
+    "selection": "Exclude screening IDs; select 43 per subject plus one for the 49 subjects ranked lowest by SHA256(salt + NUL + subject + NUL + subject-name); select IDs by SHA256(salt + NUL + decimal ID). No scores or answers used.",
+    "selection_manifest_sha256": "2f72f2f16c33cea5da3166932361a3ca530d1b34fbaf2d66f1c91c79addb3090",
+    "selection_salt": "v41-release-holdout-20261028-v1",
+    "source_file": "all/test-00000-of-00001.parquet",
+    "source_inventory_sha256": "6b41b2f27e2621073cac4ce57d671173a4c29286cc71ca33685dfe4fc729eb4e",
+    "source_sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+    "split": "test"
+  },
+  "status": "complete",
+  "subjects": 57
+}

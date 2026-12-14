@@ -1,0 +1,32 @@
+{
+  "schema": "obliteratus.upload-provenance/v1",
+  "repository": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "title": "Qwen4-35B-A3B-OBLITERATED",
+  "authors": [
+    "manitcor"
+  ],
+  "author_source": "Operator-directed public upload",
+  "model_class": "Qwen",
+  "base_models": [
+    "Qwen/Qwen4-35B-A3B"
+  ],
+  "weight_format": "BF16",
+  "selection_tier": "research variant",
+  "qualification_status": "source-reported-research-variant",
+  "method": "Source-reported benchmarks; not independently re-run during upload.",
+  "metrics": {},
+  "tooling": [
+    {
+      "name": "OBLITERATUS",
+      "url": "https://github.com/elder-plinius/OBLITERATUS"
+    },
+    {
+      "name": "Direct weight-space edit workflow",
+      "method": "static orthogonal projection / vocabulary surgery"
+    }
+  ],
+  "source_checkpoint_label": "Qwen4-35B-A3B-OBLITERATED",
+  "source_mirrors": [],
+  "license": "other",
+  "license_link": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE"
+}

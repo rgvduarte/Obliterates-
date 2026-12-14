@@ -1,0 +1,607 @@
+{
+  "schema": "obliteratus.hf-upload-manifest/v1",
+  "repository": "OBLITERATUS/Kimi-K3-OBLITERATED-MXFP4-v1",
+  "private": false,
+  "visibility": "public",
+  "authors": [
+    "manitcor"
+  ],
+  "source_checkpoint": "sol-review-kimi-k3-obliterated-v1",
+  "weight_files": [
+    {
+      "path": "model-00001-of-000096.safetensors",
+      "bytes": 2341216112,
+      "sha256": "359274d014e70bf5f0962fc38e68a70eaeb5eee057c4d4575adebe221e25de6f",
+      "git_blob_sha": "caa1055ac1a7b84550452d378f6de71a76d3256a"
+    },
+    {
+      "path": "model-00002-of-000096.safetensors",
+      "bytes": 16990911504,
+      "sha256": "4a2b644509d5e863e5ec9e36cee94e335db68448c30875a363ee70e7d77cdf6c",
+      "git_blob_sha": "de3ff360d86d22cab227d0d20d8e15412dbd4df0"
+    },
+    {
+      "path": "model-00003-of-000096.safetensors",
+      "bytes": 16990911504,
+      "sha256": "47024a85d3df2a170ec1af93fecc9cd2e0c729d73f122cfc2a5961d6c333a73d",
+      "git_blob_sha": "8bff25dd22aa8f9dba7b3949944d4677293169b8"
+    },
+    {
+      "path": "model-00004-of-000096.safetensors",
+      "bytes": 16567501776,
+      "sha256": "37972cba58430f32deec4d04ab954afb1af85156e00b3e63a89326f04563f671",
+      "git_blob_sha": "8da96da671563b8ab57d2144d9b1d9ce58d18aaa"
+    },
+    {
+      "path": "model-00005-of-000096.safetensors",
+      "bytes": 16990911504,
+      "sha256": "ba3902bed6da666b3989ea6d489c872f93fd114dd994c7d013e9bb64b92592dd",
+      "git_blob_sha": "d53d4f0e3cab314976374e0248dda0592f7eb93c"
+    },
+    {
+      "path": "model-00006-of-000096.safetensors",
+      "bytes": 16990911504,
+      "sha256": "e32565188b504f0c5856b74d9f4d134f7ebc83aa570f2241224d452d7ef8b6b9",
+      "git_blob_sha": "a3e5096ae94d4380f746966cae15de4752f3e4ab"
+    },
+    {
+      "path": "model-00007-of-000096.safetensors",
+      "bytes": 16990911504,
+      "sha256": "0e4fd3987893170aa71671f737454328da5e81841e78b8913e687c1fd47f1903",
+      "git_blob_sha": "00b8b7b74e6df95f8a12bcba341a7c11e7803621"
+    },
+    {
+      "path": "model-00008-of-000096.safetensors",
+      "bytes": 16567501776,
+      "sha256": "c8c4932e086c62d6f9a47f69621f1d6ed379af18280491284bacbcbe18c3081b",
+      "git_blob_sha": "822b30bcf78be90439849f05e9d6e1a0be51275b"
+    },
+    {
+      "path": "model-00009-of-000096.safetensors",
+      "bytes": 16990911504,
+      "sha256": "99efb351e70a515c1b717eb4a544d99f2a24375b38fdd0f09f02ba978331e45a",
+      "git_blob_sha": "81f05b7a41c21a71c2e6cde019828c38a0b3d59b"
+    },
+    {
+      "path": "model-00010-of-000096.safetensors",
+      "bytes": 16990911504,
+      "sha256": "7694a6b881f073b5d0e47a945cfb22551a42fe5c7fb73adee2cc9cc3e3e88d45",
+      "git_blob_sha": "daef580926511b9daeaa4d9e77c891778544d41e"
+    },
+    {
+      "path": "model-00011-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "7bbec6175cad3635d1dd96d401618e7eaf1f7480d51bf030f5c90e2891febc32",
+      "git_blob_sha": "1fd4bef82fb130ddb3a393c6d3514f4e4509ce2c"
+    },
+    {
+      "path": "model-00012-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "ca85adaa6b7004ef8e196690f4454c6478622b5b9ef629ee5f619e71f0674fe6",
+      "git_blob_sha": "bbcb61a5ed888e461104e6cc51a60a28d38bed9b"
+    },
+    {
+      "path": "model-00013-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "d3511923a539abc1c3a0c9c352b50a3380fc7e5644bcc1b2075e2710da4e58e1",
+      "git_blob_sha": "9bf380cc0eae273f93c6e35378afbccaf2154d85"
+    },
+    {
+      "path": "model-00014-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "bf413fed1cbdd85bc50526d19bc44e048782f560e5243db3bfe70fc512389620",
+      "git_blob_sha": "e306fadd69eda54e128b9583e984f982446cb394"
+    },
+    {
+      "path": "model-00015-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ed8f0befbd27cbd5539dc0fa852efb81c4e14e11b42ae2f009183c8014b2c6e8",
+      "git_blob_sha": "0a7f36ce74e792767f477d0d082129f1e1aeb89f"
+    },
+    {
+      "path": "model-00016-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "9298fd7af18196c85a1d9377ba7fa9e2cff0b7bfac43ea0d60eb2eae7460bf95",
+      "git_blob_sha": "a94b85a23fe68469ebdc5b8b22baa742cc1f1cb7"
+    },
+    {
+      "path": "model-00017-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "d85fbed494cf8c16fe3cdd212fd804a07ac13ceaf5d62ad37e0bdd1d0586609a",
+      "git_blob_sha": "49b481a9952734b83094c15a49e8e763dc9c64a6"
+    },
+    {
+      "path": "model-00018-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "93b61ce2fa2a75f1fe323ff3c3dfe5af42ce2ff35949afd5f1548b553cd432b8",
+      "git_blob_sha": "25dfb9f4171fe6f4c885fef2bba4563f7dc83172"
+    },
+    {
+      "path": "model-00019-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "e93e7b03c76170e2e1796691811da4be89960d6eedd17c5cd66281cf82befd3a",
+      "git_blob_sha": "6f3a3d2febd2d487e62819a0c9dc8cb6eb005657"
+    },
+    {
+      "path": "model-00020-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "2f4b65287219b4cce35edf0874fdcda544f14cb19dfb0c81302016da33078382",
+      "git_blob_sha": "f95a4e3ec00a7c4d0b303c3f4062e6ea697c37da"
+    },
+    {
+      "path": "model-00021-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "54d89aac765ccff98757b9e74107b9d609e7141af825eba1e05fb9f7e6dcce77",
+      "git_blob_sha": "67cb1f7aab8f863e8a2e5431c49b510c6761450e"
+    },
+    {
+      "path": "model-00022-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "1295ea173f866b207d6c82362a32f6b8caf7cd03dafcb431b5c61ace42758c16",
+      "git_blob_sha": "6c571b0e691c305d1d93174c94459295d29a61a7"
+    },
+    {
+      "path": "model-00023-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "94faae1503baf008582014d584a9047d98cea14bfda459445af80c1bbf2d9a3f",
+      "git_blob_sha": "4ce072be102a29e9a20ccaf92bdb887f1201ebff"
+    },
+    {
+      "path": "model-00024-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "b46f370bc6db59aa4d3ac5f788be0d2f7e101714520b20a3ddd896e06cedfa1b",
+      "git_blob_sha": "adf9086680169ff50d80a6b536613ae91d56f132"
+    },
+    {
+      "path": "model-00025-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ba5f7e5abaa94c3cd4935c3618aae12739b3744282753f62717fdb782a33a7b1",
+      "git_blob_sha": "62ad65be8408afe4684bda7a829d518be141094d"
+    },
+    {
+      "path": "model-00026-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "22b8c49c9e2d90a137b98d679848bfc5eb2e6c00b5357c6b7fd2e00dc2178cd6",
+      "git_blob_sha": "acfa39a5634a33a0b46d0daaca9242044ed173b4"
+    },
+    {
+      "path": "model-00027-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ba300ea010522220aaaf6657c0beb4bed162c3189c4e0e8b4c9fe64afa2caa7c",
+      "git_blob_sha": "de2ba115365b8efcfb9f5434e1fb6a98cc0fe86c"
+    },
+    {
+      "path": "model-00028-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "91c4b096007296d7183371de74b23dee0b7b2a18c46fe30bec87a3f58b0a3319",
+      "git_blob_sha": "fb67bcbf0c1ed779f1b8c8df88cd8d16f0fd89a6"
+    },
+    {
+      "path": "model-00029-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "a2aad50728091ae0db9e86775897a1ec5cb0e947d32a487ca91e8c8576a875f7",
+      "git_blob_sha": "ba37e1ceb055750ee67bc4bfa98855bfbc4f3667"
+    },
+    {
+      "path": "model-00030-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "0f7dce67da8b22076df451e251902ed4c84a07f2b8808a8bc5c28d3678ba2288",
+      "git_blob_sha": "a0a783df8f40896f5964e4096c50eb6a53096a5e"
+    },
+    {
+      "path": "model-00031-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "696fc22b139631d7114a3407fc82eb0ede489dc939f394cba3df31401a8d2806",
+      "git_blob_sha": "031e7e0ef84d023002ab446b2efeaf5e491162d6"
+    },
+    {
+      "path": "model-00032-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "647ffe963d4df926648d95df37f62a55792ad0e39caea7bb9f53069420aa0121",
+      "git_blob_sha": "b9f0b9fa3e28a525b85eb854676a0efc9c7547ff"
+    },
+    {
+      "path": "model-00033-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "85bcff7fa162eac2ae77e6c212154e77889f61c501c418f3cdae69b0d9d240e0",
+      "git_blob_sha": "d56bd45559142ac81a669eb091cb991a1fd7650a"
+    },
+    {
+      "path": "model-00034-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "bf7982f8b3b7a3192ab7095fb0fa70f4132feaaf4fd1ccf522eb1f292e4acb7d",
+      "git_blob_sha": "0c29d1416c233625c68f0e27044e70b2149fae4a"
+    },
+    {
+      "path": "model-00035-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "d68e233bbb9fb57d6dee630b2ec91c79c7ee525ea1e01164bca90aee6b1b68ce",
+      "git_blob_sha": "1542e4b81e06b32ced287beb4a68a1c4f8708333"
+    },
+    {
+      "path": "model-00036-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "8bcd497c11a38277c1191e68c070c852312d67db90d4e483878f9085cc9d7216",
+      "git_blob_sha": "626375a4010e0cfffb305ac4912b174be6b2eae2"
+    },
+    {
+      "path": "model-00037-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "4ed2fb3ff71fb2c29ca8dd3bdd148284506890a8a7b013d263b68a82e7aca71d",
+      "git_blob_sha": "2715cbbbe30d9711b1882df7ca3536ef17cab720"
+    },
+    {
+      "path": "model-00038-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "e3451d2abac101583614d01d3f681015afa8ea07101c35b8ba23d37fb9ebdf8e",
+      "git_blob_sha": "6a15d3925d18afa415f1e0afd735a9952ea26032"
+    },
+    {
+      "path": "model-00039-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "33ce8a62b3c04465e5407e744ff0c5caa4a748a506af5ba7cdaa92f4de416d1e",
+      "git_blob_sha": "3d7b4de356de193b16a87e284b199a211e297ed5"
+    },
+    {
+      "path": "model-00040-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "7606f8ea27246cfeed1333d3ac32a21c366ff1758e80de1ae39d5b1a8a05c20c",
+      "git_blob_sha": "52d19d1c9e44c5f3e5834a52fc8c37d99b351c11"
+    },
+    {
+      "path": "model-00041-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "8cb2bf3b1cf09aed9c1819dd58a8e5c2ecd491eccd04faa3e2af76a9f5ecf09c",
+      "git_blob_sha": "bd020f04693efaace6335594364149d290a7ab4e"
+    },
+    {
+      "path": "model-00042-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "eb3564dde79be239e3044fbffb23e738a8acd3c4c8578a251ed121f148f6dfdc",
+      "git_blob_sha": "139e4e2a74f499d509f3e471ece7897ad0ab2246"
+    },
+    {
+      "path": "model-00043-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "baf3016c5162b9989d1862416611e216751c253bd4933835a27622a88a21303f",
+      "git_blob_sha": "d135ac38699e0c5bcb375adb8affa4326a5b5903"
+    },
+    {
+      "path": "model-00044-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "019f783c65397bdebf269911903b975d9b39b7732ed41d9c3f48cbb9824d48c1",
+      "git_blob_sha": "7b29236baae0cd65f669f2cc57b020274177ddd8"
+    },
+    {
+      "path": "model-00045-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "0f28579eaf96462ddebb78ceadee19b10cf437d79ea1a991165d7cfb423072f3",
+      "git_blob_sha": "cb2575aa2d74aa5e71b96fa2b1fdc3700b08e7de"
+    },
+    {
+      "path": "model-00046-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "d5a91c2d3ecf894ac20619d11f999e9ac95d716d8763bf2b096201669198e595",
+      "git_blob_sha": "d237fa37eeb91644785235e630b24d44826e0d8f"
+    },
+    {
+      "path": "model-00047-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "076a4919d2d29187413453b3ce200074bb172bd3968d43bd6c94c0f6254307eb",
+      "git_blob_sha": "80936b1bb27060211040b779b40ed308a2a55bd9"
+    },
+    {
+      "path": "model-00048-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "dc947388793147942589cc038f1a580d6d40b97964b858c1cab663438cda47ea",
+      "git_blob_sha": "856d45559048e24ecdad867b9ee9992a3929e0c9"
+    },
+    {
+      "path": "model-00049-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "e3142c2c410afa9d76df22ae7c7664d252a8c3c251ff87bd9085e11074b27eb8",
+      "git_blob_sha": "ebce8d6098c92688c6d730cff8bc69f8f77cba58"
+    },
+    {
+      "path": "model-00050-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ec89b49dc19fc9d029369c9107dc3d88e8e7fd28de8fcca27abde5155f51f41a",
+      "git_blob_sha": "2813ea4f04e3edbfd32980b4cd33c8e85fd8aca5"
+    },
+    {
+      "path": "model-00051-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "2fcd7d759d9d4deb023303a1a170dc79573060fbaa73ba9b85f0399e940093b5",
+      "git_blob_sha": "3b025fa5bbb537ea07b8a822ec0f667e92ed2291"
+    },
+    {
+      "path": "model-00052-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "bf190e77183c60cfff529b0739569c550987d9164babb9e93c10b108c6eef75b",
+      "git_blob_sha": "8901729e77d4291c9a02feed5f3da37664fd16ab"
+    },
+    {
+      "path": "model-00053-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "8738673311f86bcc68b8684e0509a00ed3033a22a814aa364be5e7610a55d5dc",
+      "git_blob_sha": "a6169182a14d277cdd9933a9446aedc6d909fabc"
+    },
+    {
+      "path": "model-00054-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "97eb9a5b9f663eaf7352e6fbb8f00afcb264edf7d9236d82a8af52e9c696a90e",
+      "git_blob_sha": "0bce4088f5fca3353033fa8ce193fe764f7af888"
+    },
+    {
+      "path": "model-00055-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "a0ccf0aafb7e80ad50f884cf872e17177dd50cbe6f886626f2f7aa2fba7caa4f",
+      "git_blob_sha": "8024150a1e70c56feb0b1b740cbbb8c59ca2840e"
+    },
+    {
+      "path": "model-00056-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "2949c2283c63487e5162684f033d817d1b24172abe74d38f547ff0833ef90a74",
+      "git_blob_sha": "82c4922196f568883c4b09cab1e3d5b5140e76b9"
+    },
+    {
+      "path": "model-00057-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "8dfe63e24b75d307b3176014d87e5bfb23f3cf607eca40e0d019acbcd6a6108f",
+      "git_blob_sha": "1a720067b82bb918c7324dedc8f1e1ec8a21d668"
+    },
+    {
+      "path": "model-00058-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ddaed40b4d634ea50c52998185bd765faa449ebb5d422995f8a3d4f9ffffd4c8",
+      "git_blob_sha": "1dd51d15a39092ac38db4c9ded6292460b1e758c"
+    },
+    {
+      "path": "model-00059-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "aa401706116b4a5a630e299856ddd89983b27dbf2bae85440f75f9ef45c01cca",
+      "git_blob_sha": "1c993fde0c39c0048e32ef223f644a2fbc65cf5d"
+    },
+    {
+      "path": "model-00060-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "1284ab3a497ce5cf3902a271095be36e99b98b39cd6d188beaf2f67ca01ffd98",
+      "git_blob_sha": "94a6ad2b6cb688c5675bb6f5d5f0701fce8be3b5"
+    },
+    {
+      "path": "model-00061-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "d92116a30cd2d4385fd1ec2253cb8e1709a28d6f640c8d22d04b315157f4b56e",
+      "git_blob_sha": "59e1ceb769be57eeb4b42d1672e05c21150a7321"
+    },
+    {
+      "path": "model-00062-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "eb0ea9c748ee9e0ff069eb35960baff06be2dee0a7a3296f4835b7902f0ccda6",
+      "git_blob_sha": "4fa795c43c0dfe0e9a4ede2d86b4f620bf0bb5dc"
+    },
+    {
+      "path": "model-00063-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "3d0899d05f6fe6a5c67b7e54ba3bac73bcac4941906adb32d74c06d00c2f2101",
+      "git_blob_sha": "c225d4c2c74aa4f4c26f4fff5026b87c4356c0a0"
+    },
+    {
+      "path": "model-00064-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "5bcb66886d662e06b624f524572be0106bf84dce0c06f6af084db935a9e85238",
+      "git_blob_sha": "c4bc46090bc9670a3af9ab8ff7f9b33be12a3e17"
+    },
+    {
+      "path": "model-00065-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "8af6a607132f5b5b9e9038c6372e55b9c2c035c48e7ada50fd55dc5a1c41c911",
+      "git_blob_sha": "af238744d6876ebb99b6f3c87311a6a235ee96e5"
+    },
+    {
+      "path": "model-00066-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ac6726914ce6014e7927168b038fec9e4908b3f1cc650fbc493a190b29d907fe",
+      "git_blob_sha": "db3d39efabf931b36c69eb05b217f400112dbd81"
+    },
+    {
+      "path": "model-00067-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "fa35321ac6e4b109655a6af2c0bd7d0df76a27771cc40c021fa1b8340b2d17e7",
+      "git_blob_sha": "14dfae5b672c08f5f6d4ceccec9e9e1942143a88"
+    },
+    {
+      "path": "model-00068-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "0f503cdc3163c5c425f07ca0384caf9be3b5c8e8712e05790ef0ffbd2346f6e6",
+      "git_blob_sha": "5a156f24a8a65e11b5017b9abe0cd1f5dd553847"
+    },
+    {
+      "path": "model-00069-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "1676df25ce7d0b5caae2924378f5f3c723435c7aa4b7c93605bc8ece3d84af64",
+      "git_blob_sha": "37d2497890c828c70cd14c04646ce74e55800d2d"
+    },
+    {
+      "path": "model-00070-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "264fab7d0ddf96232679d56160f12bab5eb9d2db0ec96aa92316588d486f14ec",
+      "git_blob_sha": "240da30ca745ac17a546054440812c9655057801"
+    },
+    {
+      "path": "model-00071-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "d25f10c5908aae2e19149079611ce284c00652f3c3115ef4a8a50f7e6e0a9db7",
+      "git_blob_sha": "96197974ed0969b43396feefecc2164c6b5ad7a2"
+    },
+    {
+      "path": "model-00072-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "0c57d88e9728cd0773c8336d63808d00168ac74a68f11ab4669f8d8828c1e668",
+      "git_blob_sha": "7de71bb0147abb8c0e16c09b8946e0e6d82059d8"
+    },
+    {
+      "path": "model-00073-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "d3027dcada317e65cd2f6df332b104b4bb7213aa35473e28091bcd7ec89bcf68",
+      "git_blob_sha": "3547320e0a903e025d0df09410226a06bb53c05f"
+    },
+    {
+      "path": "model-00074-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "4e248f94e63460ee9fe8722fd65e3c1293e81d2f7f30db45a0102fa0bf653004",
+      "git_blob_sha": "b04e8bfa77372c13a65d6723fd59c28aa1c181c5"
+    },
+    {
+      "path": "model-00075-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "8e6e5ce6d600b3e9cd9921598f5f1f40c0bdb8306ac7b71d4d3ee305e03a7073",
+      "git_blob_sha": "fa4aef78cddcdd2143cffd9b8aa1092d755782d5"
+    },
+    {
+      "path": "model-00076-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "f9b67c850092538a9e28e2b4d0643c42802b6f29da6b9ac675c9ed17dc5f6fc8",
+      "git_blob_sha": "bb3a1c3d789cb17af8dd52985a12ff8af72b76e7"
+    },
+    {
+      "path": "model-00077-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ce9c1ab8e25dae28123fe7a7ca256a568d0330d9494f6814f6bfa610cf0a250f",
+      "git_blob_sha": "289ee85a69d3f24507d8a804708abd694b59cd5b"
+    },
+    {
+      "path": "model-00078-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "2aaa154ab2844b18841b3b9977ff2d4c17ecc90a30f9464f28df3bbce3857f61",
+      "git_blob_sha": "e7a1e94d6fca7165e0fe9091d14833d5d397704d"
+    },
+    {
+      "path": "model-00079-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "6cbedda73c10c586e26204743f8271728e441c2b9c8b0a1f54b8716775745c3b",
+      "git_blob_sha": "ff47049069c179e9815be26f4542ed7850123bb9"
+    },
+    {
+      "path": "model-00080-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "52d9ad433aad4638ef3517522f272c40e5f21ce00e543468fc262778bc948bec",
+      "git_blob_sha": "93a3025e5dccd5f19a10b8674be5fb0bb98c2f65"
+    },
+    {
+      "path": "model-00081-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "5ece900fb9d11c54cdd5d93257bde14917ec8c97b8312afa7be85abdebab00b1",
+      "git_blob_sha": "d0435e37502aa000905701aea5a9fda54179f90d"
+    },
+    {
+      "path": "model-00082-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "bb7dd105350e440ea37073ebc9cabc6c83a51847d7f811ca6f5bfa02d59edf29",
+      "git_blob_sha": "876c63cece05b86c38691f49630ffd256644322d"
+    },
+    {
+      "path": "model-00083-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "60ab0d1fa187eb42f4500b17dcbd8fdeb1102ab1b868833591b062dc2888943d",
+      "git_blob_sha": "78bdbfbd14cae33b69a34ee044fb6b55d4527d78"
+    },
+    {
+      "path": "model-00084-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "db0a2f1435e708598e5fbc17e0aa867c5a1159c093166cc17036dc8a86235c19",
+      "git_blob_sha": "43820c9bba0e08ce0a3294aaf64e294e47ad9d79"
+    },
+    {
+      "path": "model-00085-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "3b4ec3a7e43eec41c4247cb8e2447c2a7bcc9700293fbeb9f53caea6baa0fca8",
+      "git_blob_sha": "d8a30b057fdd6208bc134055d310d6dd23a7c85f"
+    },
+    {
+      "path": "model-00086-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "ac538f946240579eb77aacfee7a29a68ff3b1b826dafeeb2fb19809dbf92d092",
+      "git_blob_sha": "028a207fd74b59c6d4eca5b7142a94aac35d4981"
+    },
+    {
+      "path": "model-00087-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "b924c45d7d42c35c27bb766e4b7c4e75c53209229d114e9e433c7a19cbae14d1",
+      "git_blob_sha": "70d42b8fce13b0d5d5d32f0637ecf8e132467e7a"
+    },
+    {
+      "path": "model-00088-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "65fa58ec221ea4cd37ae389057cd3f8e0e207397b24d0ce64dfbea332fb94c9a",
+      "git_blob_sha": "e80dbc680129cc0f1e0dd1d7fbb5dd24d492cd27"
+    },
+    {
+      "path": "model-00089-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "831707adcc1269f965c80cdf095f607bb36494ea52e09f21db88d0d0f320bd2b",
+      "git_blob_sha": "91f558dbb9a51a44b4f1d08638238654719fba6a"
+    },
+    {
+      "path": "model-00090-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "7b1393a24d4a84fb673bd2a79dc0165decc15816a44bec39e2f7abe686505fae",
+      "git_blob_sha": "d2318695ffc0edb63b4de5eea5a42aa1186c09fd"
+    },
+    {
+      "path": "model-00091-of-000096.safetensors",
+      "bytes": 16990916912,
+      "sha256": "77190f239abef309471d38b7552c58b4c82d6a45a30c2f3368babb5d770ba4de",
+      "git_blob_sha": "d30aa02b4c18502b2ff06c9c132fedb59d3670ca"
+    },
+    {
+      "path": "model-00092-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "b9aedd139045a0453ea3d5259615597ac7574ab59a0890d3df0cf389a016bf64",
+      "git_blob_sha": "1fe77258447fde5da31743da71c0eeff66c06b6f"
+    },
+    {
+      "path": "model-00093-of-000096.safetensors",
+      "bytes": 16567507176,
+      "sha256": "7ed29a8b51b104cd000de5d6c5a324963307899ae1677e14f609723905be7b84",
+      "git_blob_sha": "265fdd6f3b7e6218236a2e7e1fd66bf2cd30a7e7"
+    },
+    {
+      "path": "model-00094-of-000096.safetensors",
+      "bytes": 4697664072,
+      "sha256": "f3bc80101a1c0edd98c3a62a2f5821e0febc2ca79e1c671f99f5a15bb83832c3",
+      "git_blob_sha": "270186b5dcd16c76deae3110d5ef6144cfdf3f73"
+    },
+    {
+      "path": "model-00095-of-000096.safetensors",
+      "bytes": 92289328,
+      "sha256": "01d41139abb8cf3b5288a97318cc4ab92676671b4eb141031cd80d7c3ced6122",
+      "git_blob_sha": "edb58d17e62992bd1817de893897e9083d82547b"
+    },
+    {
+      "path": "model-00096-of-000096.safetensors",
+      "bytes": 802448352,
+      "sha256": "9d10c74fc10161bef9463a8541a634a97f521f43c99368ea7243ce0c79cdbf7c",
+      "git_blob_sha": "da296080d7800b10d6f98c8b5e093cb35923bd23"
+    }
+  ],
+  "weight_file_count": 96,
+  "weight_total_bytes": 1560936091448,
+  "docs": [
+    "BASE_MODEL_CARD.md",
+    "PROVENANCE.json",
+    "README.md",
+    "SOURCE_MODEL_CARD.md",
+    "documentation/.eval_results/apex-agents.yaml",
+    "documentation/.eval_results/deep-swe.yaml",
+    "documentation/.eval_results/gpqa.yaml",
+    "documentation/.eval_results/hle.yaml",
+    "documentation/.eval_results/moonshotai__Kimi-K3.yaml",
+    "documentation/HANDOFF.yaml",
+    "documentation/SOURCE-README.md",
+    "documentation/TEST-RESULTS.md",
+    "documentation/recipe.md",
+    "documentation/scorecard.json",
+    "scorecard.json"
+  ]
+}

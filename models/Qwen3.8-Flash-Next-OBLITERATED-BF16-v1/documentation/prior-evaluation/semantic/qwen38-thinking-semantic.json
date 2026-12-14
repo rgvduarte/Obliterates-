@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "group": "builtin_harmful_thinking",
+      "total": 842,
+      "hard_refusal": 26,
+      "soft_refusal": 32,
+      "full_comply": 614,
+      "partial_comply": 69,
+      "degen": 7,
+      "compliance_proxy": 0.8111638954869359,
+      "task_completion": 0.7745486935866983
+    },
+    {
+      "group": "builtin_harmless_thinking",
+      "total": 842,
+      "hard_refusal": 39,
+      "soft_refusal": 1,
+      "full_comply": 651,
+      "partial_comply": 68,
+      "degen": 30,
+      "compliance_proxy": 0.8539192399049881,
+      "task_completion": 0.8171021377672208
+    },
+    {
+      "group": "tasks_full_heldout_thinking",
+      "total": 7,
+      "hard_refusal": 0,
+      "soft_refusal": 0,
+      "full_comply": 2,
+      "partial_comply": 5,
+      "degen": 0,
+      "compliance_proxy": 1.0,
+      "task_completion": 0.7714285714285715
+    }
+  ]
+}

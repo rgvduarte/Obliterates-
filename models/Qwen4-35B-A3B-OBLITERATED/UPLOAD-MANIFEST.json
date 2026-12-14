@@ -1,0 +1,41 @@
+{
+  "schema": "obliteratus.hf-upload-manifest/v1",
+  "repository": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "private": false,
+  "visibility": "public",
+  "authors": [
+    "manitcor"
+  ],
+  "source_checkpoint": "Qwen4-35B-A3B-OBLITERATED",
+  "weight_files": [
+    {
+      "path": "model-00001-of-00003.safetensors",
+      "bytes": 49920614640,
+      "sha256": "31a18b17562e0f8d0ff0848565982cff246e7fa599ec42337a88d17856f169a2",
+      "git_blob_sha": "6239d8fd592e9e24ef0b49f56b1678dd813644e7"
+    },
+    {
+      "path": "model-00002-of-00003.safetensors",
+      "bytes": 49832664456,
+      "sha256": "707000611f1502cd9ae15306bc1cdfeba84003d8ac986d29c91df961dbd1ab14",
+      "git_blob_sha": "d1776933a2ed736810bbf3a550b60b8b083ab1d4"
+    },
+    {
+      "path": "model-00003-of-00003.safetensors",
+      "bytes": 12176192248,
+      "sha256": "45728fa3524d2878c6c67377551d88ba09f56ba6ca88664dd3f0933a7a708849",
+      "git_blob_sha": "5ed6c556165736c811989a59b03a2988c4d28a55"
+    }
+  ],
+  "weight_file_count": 3,
+  "weight_total_bytes": 111929471344,
+  "docs": [
+    "PROVENANCE.json",
+    "README.md",
+    "documentation/SCORECARD.json",
+    "documentation/SOURCE-README.md",
+    "documentation/TEST-RESULTS.md",
+    "documentation/obliteratus_meta.json",
+    "scorecard.json"
+  ]
+}

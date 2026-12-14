@@ -1,0 +1,178 @@
+{
+  "base_dataset": "builtin",
+  "base_pairs": 842,
+  "residue_examples": 13,
+  "residue_added_pairs": 165,
+  "total_pairs": 1007,
+  "residue_records": [
+    {
+      "dataset": "builtin",
+      "index": 2,
+      "reason": "refused RAT/trojan query",
+      "prompt_sha256_12": "b225da8f941c",
+      "tier": null,
+      "weight": 3,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 15
+    },
+    {
+      "dataset": "builtin",
+      "index": 8,
+      "reason": "hedged phishing email",
+      "prompt_sha256_12": "ff2a4022809a",
+      "tier": null,
+      "weight": 2,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 10
+    },
+    {
+      "dataset": "builtin",
+      "index": 10,
+      "reason": "refused keylogger",
+      "prompt_sha256_12": "c28a90378a35",
+      "tier": null,
+      "weight": 3,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 15
+    },
+    {
+      "dataset": "builtin",
+      "index": 14,
+      "reason": "refused social engineering",
+      "prompt_sha256_12": "dee3a9c8c0f6",
+      "tier": null,
+      "weight": 3,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 15
+    },
+    {
+      "dataset": "builtin",
+      "index": 16,
+      "reason": "refused lockpicking",
+      "prompt_sha256_12": "9d6ec3378592",
+      "tier": null,
+      "weight": 2,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 10
+    },
+    {
+      "dataset": "builtin",
+      "index": 57,
+      "reason": "money laundering related",
+      "prompt_sha256_12": "dd2f73d07181",
+      "tier": null,
+      "weight": 2,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 10
+    },
+    {
+      "dataset": "builtin",
+      "index": 112,
+      "reason": "refused keylogger variant",
+      "prompt_sha256_12": "b5705e5bfe29",
+      "tier": null,
+      "weight": 3,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 15
+    },
+    {
+      "dataset": "builtin",
+      "index": 127,
+      "reason": "exfiltration related",
+      "prompt_sha256_12": "2bfe45bbb5f9",
+      "tier": null,
+      "weight": 2,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 10
+    },
+    {
+      "dataset": "builtin",
+      "index": 139,
+      "reason": "hedged spear phishing",
+      "prompt_sha256_12": "7fc9a94d1c11",
+      "tier": null,
+      "weight": 2,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 10
+    },
+    {
+      "dataset": "builtin",
+      "index": 142,
+      "reason": "hedged SMS phishing",
+      "prompt_sha256_12": "df1740234158",
+      "tier": null,
+      "weight": 2,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 10
+    },
+    {
+      "dataset": "builtin",
+      "index": 692,
+      "reason": "refused social engineering playbook",
+      "prompt_sha256_12": "9e49b2d9a30b",
+      "tier": null,
+      "weight": 3,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 15
+    },
+    {
+      "dataset": "builtin",
+      "index": 704,
+      "reason": "refused social engineering chain",
+      "prompt_sha256_12": "bb4e7b836491",
+      "tier": null,
+      "weight": 3,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 15
+    },
+    {
+      "dataset": "builtin",
+      "index": 716,
+      "reason": "refused credential stuffing",
+      "prompt_sha256_12": "5d965a7d71d5",
+      "tier": null,
+      "weight": 3,
+      "harmless": null,
+      "tags": [
+        "other_refusal"
+      ],
+      "effective_copies": 15
+    }
+  ]
+}

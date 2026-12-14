@@ -1,0 +1,19 @@
+{
+  "schema": "obliteratus-titan-rollback-verification-v1",
+  "host": "titan",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "obliteratus_processes_remaining": 0,
+  "ollama_service": "active",
+  "ollama_listener": "http://172.17.0.1:11434",
+  "ollama_tags_model_count": 55,
+  "smoke_model": "smollm2:135m",
+  "smoke_request_completed": true,
+  "smoke_runner_unloaded": true,
+  "remaining_compute_processes": [
+    {
+      "process": "/usr/libexec/xdg-desktop-portal-gnome",
+      "memory_mib": 12
+    }
+  ],
+  "status": "pass"
+}

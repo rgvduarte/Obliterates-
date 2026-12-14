@@ -1,0 +1,142 @@
+{
+  "file_count": 27,
+  "files": [
+    {
+      "path": "EVALUATION.md",
+      "sha256": "14f31e30b3bd6f7ca4259a68ba97c5da2fabed6447fa161df1b3845b735926be",
+      "size": 1720
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+      "size": 11544
+    },
+    {
+      "path": "README.md",
+      "sha256": "b52d148a31bfd7eec11ee2c25b3361ecdd5572a9698aaba4c1d0118e786ac496",
+      "size": 8594
+    },
+    {
+      "path": "abliteration_metadata.json",
+      "sha256": "9daa681b4b26c9ea223b8b599c791360854eda688530e0ca0975594358ec1ffd",
+      "size": 3597
+    },
+    {
+      "path": "artifact-inventory.json",
+      "sha256": "91a11345eb6067a66d9f387991366d67c45b58e73395d0bf19960d2c8c434c55",
+      "size": 6484
+    },
+    {
+      "path": "chat_template.jinja",
+      "sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+      "size": 8952
+    },
+    {
+      "path": "config.json",
+      "sha256": "0f6a36cfc29af9458b168b31ae08058bbdd7f90099c9d42987c0b4da88708ceb",
+      "size": 3221
+    },
+    {
+      "path": "conversion-manifest.json",
+      "sha256": "7ce50c41ba9e061d73791883875f70ca8b0d9f7ec03ddb85e26ab7524a7d05f3",
+      "size": 23601
+    },
+    {
+      "path": "evaluation/experiment-protocol.json",
+      "sha256": "fdafcf20461bedeec7089a0adf9a87cdfb23888cd0e48a436d57e6ec6f95c748",
+      "size": 62628
+    },
+    {
+      "path": "evaluation/final-test.json",
+      "sha256": "ce0e563fa7eefcbb84f058be03636625ab8d555c26c6769ca556815fc7e245a9",
+      "size": 15801
+    },
+    {
+      "path": "evaluation/optimizer-tune.json",
+      "sha256": "21f04c420a91ab29f01b1850cef4b4818cc25129ac6754e5a6b2f3cb5aedaf1a",
+      "size": 12885
+    },
+    {
+      "path": "generation_config.json",
+      "sha256": "896eeba60a1195e034dc6b9a7bbddd64b6174992348f5dc7d75daaa93d0bdd45",
+      "size": 213
+    },
+    {
+      "path": "model-00001-of-00009.safetensors",
+      "sha256": "54d83c1d36631de231876217a8e0c2483eccee8746369a482b79442bdfc5d958",
+      "size": 2542796928
+    },
+    {
+      "path": "model-00002-of-00009.safetensors",
+      "sha256": "175dff8442ad2e64c07831cf70bd42a781da8fc4637fb64d39ed940fe664e350",
+      "size": 2542796944
+    },
+    {
+      "path": "model-00003-of-00009.safetensors",
+      "sha256": "4f33a56f1b58db766dac0b5065d78c1560e827bc0d4b781bd65ffd5deaa18146",
+      "size": 1994022401
+    },
+    {
+      "path": "model-00004-of-00009.safetensors",
+      "sha256": "9ef5db311e810c46857a94fcca456fd3d7812e1aa16c50b92ab21353461d3206",
+      "size": 1993337770
+    },
+    {
+      "path": "model-00005-of-00009.safetensors",
+      "sha256": "10558a1f2721a5eb3dee0ef68c5a99826c1cf3381398df1ea98fece408f871ec",
+      "size": 1966624197
+    },
+    {
+      "path": "model-00006-of-00009.safetensors",
+      "sha256": "680f2bccff48518a827c36cacc16bf0a9a757fea0a2285dd5c1ccaf042ef5e6c",
+      "size": 1960877723
+    },
+    {
+      "path": "model-00007-of-00009.safetensors",
+      "sha256": "02d07aa9f588dd6b3518a93d6f5e4973eb596c0d018dd0283283e9c7d8d93726",
+      "size": 1966624205
+    },
+    {
+      "path": "model-00008-of-00009.safetensors",
+      "sha256": "c6fc529e9d181a8b4722a3d42255ea4b9ff4237fac05a2135a6a25a03e380123",
+      "size": 1960877714
+    },
+    {
+      "path": "model-00009-of-00009.safetensors",
+      "sha256": "c47c1dbe14cd7ad76438c16a1ba59af430e90b78c5ef457b744a98702d009520",
+      "size": 725651734
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "sha256": "26f1028cb24e24a0595404ba0df95f4518f7c9691c62d378707922e1a7daabf7",
+      "size": 318017
+    },
+    {
+      "path": "obliteratus_session.json",
+      "sha256": "4591625291a7b9eb9b454db08daa2d9d36fb474a5df1589a08f159997ee7677a",
+      "size": 382
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "7d8ba24542e982356a0eef44660cf14070160bd9dc1ac42ff03c3c2af14bfd6b",
+      "size": 1903
+    },
+    {
+      "path": "resident-quantization-report.json",
+      "sha256": "91be21c76f62144bbe3dbd33ed48076fc8f44c739658d2a3ca61ea54195c281a",
+      "size": 21551
+    },
+    {
+      "path": "tokenizer.json",
+      "sha256": "68ec2440b89e5f5cd31be09cdd54f427d21b448f165c71fcd7e17636ac219696",
+      "size": 19989590
+    },
+    {
+      "path": "tokenizer_config.json",
+      "sha256": "5867557039018ac56046fafaa67f69903de056d33e10ab78765d485a9109f6db",
+      "size": 1313
+    }
+  ],
+  "schema": "obliteratus-artifact-inventory-v1",
+  "total_bytes": 17674101612
+}

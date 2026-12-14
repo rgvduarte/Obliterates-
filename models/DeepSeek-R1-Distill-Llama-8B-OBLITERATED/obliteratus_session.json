@@ -1,0 +1,9 @@
+{
+  "label": "advanced on DeepSeek-R1-Distill-Llama-8B (09:07)",
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "model_choice": "DeepSeek / DeepSeek-R1 Distill Llama 8B",
+  "method": "advanced",
+  "dataset_key": "custom",
+  "prompt_volume": 33,
+  "source": "obliterate"
+}

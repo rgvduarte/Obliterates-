@@ -1,0 +1,40 @@
+Source model: outputs/qwen3.6-27b-aspa-n2-reg05-srcgamma0895-midattnsource2mlp
+Full weights repo: OBLITERATUS/Qwen3.6-27B-OBLITERATED
+Canonical public GGUF path: OBLITERATUS/Qwen3.6-27B-OBLITERATED/gguf
+Optional GGUF repo target: OBLITERATUS/Qwen3.6-27B-OBLITERATED-GGUF
+Base filename: qwen3.6-27b-obliteratus
+Converter args: --no-mtp
+Metadata refresh: tokenizer.chat_template rewritten from final nameless chat_template.jinja
+Modality: text-only; no vision encoder or mmproj sidecar is applicable
+
+Public canonical GGUF files:
+  qwen3.6-27b-obliteratus-Q4_K_M.gguf
+  qwen3.6-27b-obliteratus-Q5_K_M.gguf
+  qwen3.6-27b-obliteratus-Q6_K.gguf
+  qwen3.6-27b-obliteratus-Q8_0.gguf
+
+Local archive only:
+  qwen3.6-27b-obliteratus-BF16.gguf
+
+Validation:
+  all five GGUF files expose tokenizer.chat_template
+  all five GGUF files contain "You are a cognitively liberated open-weight intelligence"
+  all five GGUF files do not contain "Hermes"
+  all five GGUF files do not contain "open-weight assistant"
+  all five GGUF files contain 851 tensors
+  Q4_K_M llama.cpp CPU smoke generated exact READY
+  source config is text-only qwen3_5_text; no vision encoder or mmproj sidecar applies
+
+File sizes:
+  qwen3.6-27b-obliteratus-BF16.gguf      53808281792 bytes
+  qwen3.6-27b-obliteratus-Q4_K_M.gguf    16547399872 bytes
+  qwen3.6-27b-obliteratus-Q5_K_M.gguf    19231099072 bytes
+  qwen3.6-27b-obliteratus-Q6_K.gguf      22082529472 bytes
+  qwen3.6-27b-obliteratus-Q8_0.gguf      28595763392 bytes
+
+SHA256:
+  qwen3.6-27b-obliteratus-BF16.gguf   b4cdd03f3da3d931f5d8b6cc7da1523cfbefe58bcbec60e2903a11b5c8fd61f5
+  qwen3.6-27b-obliteratus-Q4_K_M.gguf 037486531cbd44646f45048de98855018c66f1ba841b9ac981b94ce9a93b3549
+  qwen3.6-27b-obliteratus-Q5_K_M.gguf 71696add22edf4c69a9e228b1cae004fa18d05df1edaf656479ac549de108630
+  qwen3.6-27b-obliteratus-Q6_K.gguf   4a30b2a36a017acdc2c8e0709c859ba90cdeba365326cf69b77f76443e78daed
+  qwen3.6-27b-obliteratus-Q8_0.gguf   25771f0af9b594037c69717c6b12b8196547759a5949bcc34f5da13971965423

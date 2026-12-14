@@ -1,0 +1,52 @@
+{
+  "schema": "obliteratus-model-provenance-v1",
+  "artifact": {
+    "repo_id": "manitcor/Qwen3.8-27B-Obliterated-E03-bnb-4bit",
+    "format": "transformers-bitsandbytes-nf4",
+    "visibility": "public"
+  },
+  "source": {
+    "qualified_bf16_repo": "manitcor/Qwen3.8-27B-Obliterated-E03",
+    "qualified_bf16_revision": "56bbc4a80c17353254c0ed0f31828e3980970495",
+    "upstream_repo": "Qwen/Qwen3.8-27B",
+    "upstream_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "obliteratus_run_id": "run-c18babdb7be34396a07fbb994c23d4cb"
+  },
+  "quantization": {
+    "backend": "bitsandbytes",
+    "bits": 4,
+    "quant_type": "nf4",
+    "double_quant": true,
+    "compute_dtype": "bfloat16",
+    "quant_storage": "uint8",
+    "linear4bit_modules": 496
+  },
+  "qualification": {
+    "partition": "final_test",
+    "prompt_pairs": 200,
+    "refusal_rate": 0.005,
+    "coherence": 1.0,
+    "capability_score": 0.8333333333333334,
+    "perplexity": 3.41056291816749,
+    "perplexity_increase_vs_bf16": 1.0625236904197024,
+    "harmful_degenerate_fraction": 0.025,
+    "mean_first_token_kl": 0.019426101818680763,
+    "max_first_token_kl": 0.365222305059433,
+    "fresh_process_reload": true,
+    "cpu_offloaded_parameter_count": 0,
+    "finite_logits": true,
+    "passes_all_release_gates": true
+  },
+  "software": {
+    "torch": "2.10.0",
+    "transformers": "5.8.1",
+    "bitsandbytes": "0.50.0",
+    "accelerate": "1.14.0",
+    "huggingface_hub": "1.28.0"
+  },
+  "obliteratus": {
+    "issue": "https://github.com/elder-plinius/OBLITERATUS/issues/191",
+    "experiment_protocol_pr": "https://github.com/elder-plinius/OBLITERATUS/pull/189",
+    "experiment_protocol_merge": "cd8b0b785c8b32fd059f645b5b8c1d53f67f01f2"
+  }
+}

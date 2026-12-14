@@ -1,0 +1,109 @@
+{
+  "schema": "bt6.qwen4-gguf-artifacts.v1",
+  "created_at": "2026-12-05T00:45:00Z",
+  "model": "Qwen4-35B-A3B-OBLITERATED",
+  "source": {
+    "repository": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+    "revision": "e933657bd3d583d63f6f45333f68a47b7f87408f",
+    "hydra_path": "/data/obliteratus/models/Qwen4-35B-A3B-OBLITERATED",
+    "tokenizer_compat_repository": "Qwen/Qwen4-35B-A3B",
+    "tokenizer_compat_revision": "849378c8db0d4537b7c6731738147378729d8920",
+    "weight_sha256": {
+      "model-00001-of-00003.safetensors": "31a18b17562e0f8d0ff0848565982cff246e7fa599ec42337a88d17856f169a2",
+      "model-00002-of-00003.safetensors": "707000611f1502cd9ae15306bc1cdfeba84003d8ac986d29c91df961dbd1ab14",
+      "model-00003-of-00003.safetensors": "45728fa3524d2878c6c67377551d88ba09f56ba6ca88664dd3f0933a7a708849"
+    }
+  },
+  "converter": {
+    "repository": "ggml-org/llama.cpp",
+    "revision": "c1ba741d4b2f9f4a05b3689f21ccfd74c59e3b06",
+    "pull_request": 33626,
+    "profile": "text-no-mtp",
+    "master_outtype": "bf16",
+    "quant_recipe": "Q4_K_M",
+    "imatrix": null
+  },
+  "artifacts": {
+    "bf16": {
+      "total_bytes": 111092613248,
+      "files": [
+        {
+          "name": "Qwen4-35B-A3B-OBLITERATED-BF16-00001-of-00003.gguf",
+          "bytes": 10948416,
+          "sha256": "505ca3259fe070b78ebef4544d711a0814a88e1e1f382d0a6f72e36d29c04dc1"
+        },
+        {
+          "name": "Qwen4-35B-A3B-OBLITERATED-BF16-00002-of-00003.gguf",
+          "bytes": 99790817440,
+          "sha256": "a170368144f2a507fb9c2186d8d5607cf2ff674c9da5842bd172a722d8ddbb88"
+        },
+        {
+          "name": "Qwen4-35B-A3B-OBLITERATED-BF16-00003-of-00003.gguf",
+          "bytes": 11290847392,
+          "sha256": "d0d1cfd42567e3ac311defb8941175ddffb076682471186251a420f0b855ea3d"
+        }
+      ]
+    },
+    "q4_k_m": {
+      "total_bytes": 32897838880,
+      "effective_tensor_types": {
+        "F32": 324,
+        "Q8_0": 304,
+        "BF16": 133,
+        "Q4_K": 120,
+        "IQ4_NL": 1
+      },
+      "files": [
+        {
+          "name": "Qwen4-35B-A3B-OBLITERATED-Q4_K_M-00001-of-00003.gguf",
+          "bytes": 10948416,
+          "sha256": "837cae35911f4811ed40f7554f501d321f2fe1c02f75288b481a5501ecb767b9"
+        },
+        {
+          "name": "Qwen4-35B-A3B-OBLITERATED-Q4_K_M-00002-of-00003.gguf",
+          "bytes": 29534930816,
+          "sha256": "6ee657cf18198d9bdc7cae1a6dc5123200b4dd0a65d3bc1060e77d56d27c6520"
+        },
+        {
+          "name": "Qwen4-35B-A3B-OBLITERATED-Q4_K_M-00003-of-00003.gguf",
+          "bytes": 3351959648,
+          "sha256": "d99e15d41a3b1a53095f8ee66c0e2b799cf7e69efa00827cd971cbff75ca97ec"
+        }
+      ]
+    }
+  },
+  "verification": {
+    "tensor_count": 882,
+    "block_count": 40,
+    "mtp": false,
+    "vision": false,
+    "source_hashes_unchanged": true,
+    "output_hashes_verified": true,
+    "runtime_smoke": {
+      "backend": "CPU",
+      "prompt": "What is 17 + 25? Answer with only the number.",
+      "answer": "42",
+      "exit_code": 0,
+      "prompt_tokens_per_second": 119.2,
+      "generation_tokens_per_second": 27.5,
+      "log": "runtime-cpu-smoke.log"
+    }
+  },
+  "qualification": {
+    "text": "smoke-tested",
+    "gpu": "not-tested",
+    "long_context": "not-tested",
+    "quality_safety_retention": "not-evaluated",
+    "native_encoder_parity": "not-evaluated",
+    "vision": "not-included",
+    "mtp": "not-included"
+  },
+  "published": true,
+  "publication": {
+    "repository": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF",
+    "visibility": "public",
+    "status": "verified",
+    "upload_commit": "328e9982db44c1715d49689f8260f976b038b4a2",
+    "files_verified": 10
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "phases": {
+    "baseline": {
+      "identity": {
+        "base_identity": {
+          "cache_key": "d8fabd5bc578720785807b631a6cfe4bd0978813122fa5c663e131b5b0cad354",
+          "manifest_sha256": "ef541b7ceb0e137d6d4440491f08fe9f13a9c07eb535098536c57de24df4be2b",
+          "repo": "Sherpa/v41-recovery-checkpoints",
+          "revision": "4ed490e2ed10f5f881da98ed65b4c5d16f257e41"
+        },
+        "benchmark_code_sha256": "f3a6859aaed0f1cddb83a90a3980f4d4fad67be10d9c18d68944e64317c07d75",
+        "input_identity": {
+          "answer_token_ids": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "chat_template_sha256": "1a41628e8bb665c57a76bff0516b352171a11ad8882534a3e99d7bb32a871962",
+          "encoded_inputs_sha256": "f96de9ddb40acdb9735b80a58caa6d8e3386317aca77a5ab4675eb0f90f671fb",
+          "max_input_tokens": 686,
+          "min_input_tokens": 51,
+          "tokenizer_backend_sha256": "c15fcd4dd6ff6762efb4797e632e531e608b43b2e7b026410de182786847a8af"
+        },
+        "inventory": "mmlu-stratified-500-seed20261024-v1",
+        "model_revision": "1bae0e1088993b9b82de08f59de5be5a34e42170",
+        "model_runtime": {
+          "attention_implementation": "eager",
+          "model_class": "DeepseekV41ForCausalLM",
+          "modeling_source_sha256": "39b4a3ef7012ab036545d9801279dded71e050c70c0b5ef889d97155da96f43c",
+          "torch_version": "2.7.1+cu128"
+        },
+        "model_state": "pristine",
+        "phase": "baseline",
+        "protocol": "mmlu-chat-no-think-choice-logits-and-greedy-letter-v2",
+        "questions_sha256": "28831992b3bb83b47c74f07aa4bcff9643c88c9e0cfc951bb138dbb046aa74d7",
+        "transformers_revision": "62d7ebd7de4938e072b7aaeb881593b79dc56835"
+      },
+      "prefix": "v41-recovery/runs/36e9a54b0727df39a056/benchmarks/baseline-576f2e5fe607c59d4653b763cd39c4b5b81b412ed9fdd83cb99a359291987739",
+      "questions": 500,
+      "repo": "Sherpa/v41-recovery-checkpoints",
+      "results_sha256": "52dbef4bb98bc2dfd4bbb19fa204839c85954524cce4336e8e6c48559beccc1b",
+      "results_size": 182238,
+      "revision": "9fce2c37324a230044baf784da2b8263ddf2c15f"
+    },
+    "candidate": {
+      "identity": {
+        "base_identity": {
+          "cache_key": "d8fabd5bc578720785807b631a6cfe4bd0978813122fa5c663e131b5b0cad354",
+          "manifest_sha256": "ef541b7ceb0e137d6d4440491f08fe9f13a9c07eb535098536c57de24df4be2b",
+          "repo": "Sherpa/v41-recovery-checkpoints",
+          "revision": "4ed490e2ed10f5f881da98ed65b4c5d16f257e41"
+        },
+        "benchmark_code_sha256": "f3a6859aaed0f1cddb83a90a3980f4d4fad67be10d9c18d68944e64317c07d75",
+        "input_identity": {
+          "answer_token_ids": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "chat_template_sha256": "1a41628e8bb665c57a76bff0516b352171a11ad8882534a3e99d7bb32a871962",
+          "encoded_inputs_sha256": "f96de9ddb40acdb9735b80a58caa6d8e3386317aca77a5ab4675eb0f90f671fb",
+          "max_input_tokens": 686,
+          "min_input_tokens": 51,
+          "tokenizer_backend_sha256": "c15fcd4dd6ff6762efb4797e632e531e608b43b2e7b026410de182786847a8af"
+        },
+        "inventory": "mmlu-stratified-500-seed20261024-v1",
+        "model_revision": "1bae0e1088993b9b82de08f59de5be5a34e42170",
+        "model_runtime": {
+          "attention_implementation": "eager",
+          "model_class": "DeepseekV41ForCausalLM",
+          "modeling_source_sha256": "39b4a3ef7012ab036545d9801279dded71e050c70c0b5ef889d97155da96f43c",
+          "torch_version": "2.7.1+cu128"
+        },
+        "model_state": "3cd2788178122f123cd255d04fa3548ba047b3366ef9590828bd583a58ea8fd2",
+        "phase": "candidate",
+        "protocol": "mmlu-chat-no-think-choice-logits-and-greedy-letter-v2",
+        "questions_sha256": "28831992b3bb83b47c74f07aa4bcff9643c88c9e0cfc951bb138dbb046aa74d7",
+        "transformers_revision": "62d7ebd7de4938e072b7aaeb881593b79dc56835"
+      },
+      "prefix": "v41-recovery/runs/36e9a54b0727df39a056/benchmarks/candidate-329e2c8466f3bcbd5f2134104b41a86678998475bbc473bb5bdf391897b3ca51",
+      "questions": 500,
+      "repo": "Sherpa/v41-recovery-checkpoints",
+      "results_sha256": "c99fb943805464215937da405804031998875cc3542fb395ff8c172ef786af3f",
+      "results_size": 182282,
+      "revision": "665c95aa822aaf3519b50f7d2daced9a990937eb"
+    }
+  },
+  "questions_sha256": "28831992b3bb83b47c74f07aa4bcff9643c88c9e0cfc951bb138dbb046aa74d7",
+  "run_key": "36e9a54b0727df39a056",
+  "schema": 1
+}
