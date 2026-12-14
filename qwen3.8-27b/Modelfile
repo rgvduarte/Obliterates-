@@ -1,0 +1,24 @@
+# Ollama (Mac, Windows, Linux):
+#   ollama create qwen38-obliterated -f Modelfile
+#   ollama run qwen38-obliterated
+#
+# Para outro quant, troca a tag no FROM (Q2_K, Q3_K_M, IQ4_XS, Q4_K_M, Q5_K_M, Q6_K, Q8_0),
+# ou aponta para um ficheiro local: FROM ./models/Qwen3.8-27B-OBLITERATED-Q4_K_M.gguf
+FROM hf.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED:Q4_K_M
+
+# ChatML com bloco de raciocinio vazio (modo "thinking" desligado, como recomendado).
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+<think>
+
+</think>
+
+"""
+
+PARAMETER temperature 0
+PARAMETER repeat_penalty 1.15
+PARAMETER num_ctx 32768
+PARAMETER num_predict 4096
+PARAMETER stop <|im_end|>
+PARAMETER stop <|im_start|>

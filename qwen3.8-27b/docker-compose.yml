@@ -1,0 +1,35 @@
+# Servidor llama.cpp + Open WebUI (interface tipo ChatGPT).
+#   ./get-model.sh Q4_K_M
+#   QUANT=Q4_K_M docker compose up -d
+#   Abre http://localhost:3000
+# Com GPU NVIDIA:
+#   QUANT=Q4_K_M docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
+services:
+  llama:
+    image: ${LLAMA_IMAGE:-ghcr.io/ggml-org/llama.cpp:server}
+    volumes:
+      - ./models:/models:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+    command: >
+      -m /models/Qwen3.8-27B-OBLITERATED-${QUANT:-Q4_K_M}.gguf
+      --jinja -c ${CTX:-32768} -ngl 999 --host 0.0.0.0 --port 8080
+      --temp 0 --repeat-penalty 1.15 -n 4096 --reasoning off
+    restart: unless-stopped
+
+  webui:
+    image: ghcr.io/open-webui/open-webui:main
+    environment:
+      OPENAI_API_BASE_URL: http://llama:8080/v1
+      OPENAI_API_KEY: local
+      ENABLE_OLLAMA_API: "false"
+    volumes:
+      - webui:/app/backend/data
+    ports:
+      - "127.0.0.1:3000:8080"
+    depends_on:
+      - llama
+    restart: unless-stopped
+
+volumes:
+  webui:

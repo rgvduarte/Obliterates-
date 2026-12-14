@@ -2,6 +2,8 @@
 
 Espelho dos 29 modelos públicos da organização [OBLITERATUS](https://huggingface.co/OBLITERATUS) no Hugging Face (snapshot de 2026-12-14). A organização não tem datasets nem spaces.
 
+**Para usar já:** [`qwen3.8-27b/`](qwen3.8-27b) tem um kit pronto a correr localmente para o modelo com mais likes (Qwen3.8-27B-OBLITERATED), com llama.cpp, Ollama ou Docker + Open WebUI.
+
 ## O que está aqui
 
 - `models/<nome>/`: todos os ficheiros que não são pesos (README/model card, `config.json`, tokenizer, chat templates, código `trust_remote_code`, scorecards, provenance, resultados de testes), descarregados na revisão exata indicada abaixo. O `.gitattributes` original de cada repo foi guardado como `.gitattributes.hf` para não interferir com este repositório.
