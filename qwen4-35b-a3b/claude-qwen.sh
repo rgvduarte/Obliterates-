@@ -8,7 +8,9 @@ DIR="$(cd "$(dirname "$0")" && pwd)"
 URL="${ENDPOINT_URL:-$(cat "$DIR/endpoint.url" 2>/dev/null || true)}"
 [[ -n "$URL" ]] || { echo "Sem URL. Corre primeiro: python3 $DIR/endpoint.py deploy" >&2; exit 1; }
 
-TOKEN="${HF_TOKEN:-$(cat "${HF_HOME:-$HOME/.cache/huggingface}/token" 2>/dev/null || true)}"
+# `hf auth token` renova tokens OAuth (login pelo browser) antes de os devolver.
+TOKEN="${HF_TOKEN:-$(hf auth token 2>/dev/null | head -n1 || true)}"
+[[ -n "$TOKEN" ]] || TOKEN="$(cat "${HF_HOME:-$HOME/.cache/huggingface}/token" 2>/dev/null || true)"
 [[ -n "$TOKEN" ]] || { echo "Sem token HF. Corre: hf auth login" >&2; exit 1; }
 
 export ANTHROPIC_BASE_URL="${URL%/}"
@@ -20,7 +22,7 @@ export ANTHROPIC_DEFAULT_SONNET_MODEL=qwen4-obliterated
 export ANTHROPIC_DEFAULT_HAIKU_MODEL=qwen4-obliterated
 # Se o endpoint estiver desligado (scale-to-zero), espera ate 10 min que arranque.
 export ANTHROPIC_CUSTOM_HEADERS="X-Scale-Up-Timeout: 600"
-export API_TIMEOUT_MS=900000
+export API_TIMEOUT_MS="${API_TIMEOUT_MS:-900000}"
 export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 
 exec claude "$@"

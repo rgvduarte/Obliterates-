@@ -78,6 +78,22 @@ Variáveis para `endpoint.py deploy`:
 | `ENDPOINT_NAME` | `qwen4-obliterated` | |
 | `LLAMA_IMAGE` | `ghcr.io/ggml-org/llama.cpp:server-cuda` | fixa uma versão se a mais recente der problemas |
 
+## Testado (2026-12-14)
+
+Com o mesmo GGUF e a mesma configuração do `endpoint.py`, num llama.cpp local (CPU):
+
+- O modelo carrega (arquitetura `qwen4exp`) e o chat template do GGUF funciona.
+- `/v1/messages` (API da Anthropic) devolve blocos `thinking`, `tool_use` com argumentos corretos e `stop_reason: tool_use`.
+- Ida e volta com `tool_result` em streaming, como o Claude Code faz: correto.
+- Aceita qualquer nome de modelo no pedido (o Claude Code envia nomes `claude-*` em pedidos de fundo).
+
+Não testado: o deploy no Hugging Face em si e o proxy do HF com `/v1/messages`.
+
+## Problemas conhecidos
+
+- Log do endpoint com `unknown pre-tokenizer type: 'qwen4'`: a imagem do llama.cpp é anterior ao suporte do Qwen4 (início de dezembro de 2026). Apaga o endpoint e volta a criar com `LLAMA_IMAGE` numa versão mais recente.
+- Erro de permissões no `deploy`: o token do login pelo browser pode não ter permissão para criar endpoints. Cria um token **Write** em https://huggingface.co/settings/tokens e faz `hf auth login --token O_TEU_TOKEN`.
+
 ## Limitações
 
 - O GGUF é marcado pelo próprio autor como "research preview": só texto, contexto longo não qualificado.
