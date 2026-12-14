@@ -4,6 +4,8 @@ Espelho dos 29 modelos públicos da organização [OBLITERATUS](https://huggingf
 
 **Para usar já:** [`qwen3.8-27b/`](qwen3.8-27b) tem um kit pronto a correr localmente para o modelo com mais likes (Qwen3.8-27B-OBLITERATED), com llama.cpp, Ollama ou Docker + Open WebUI.
 
+Com 16 GB de memória, usa [`gemma-4-12b/`](gemma-4-12b) (Gemma-4-12B-OBLITERATED, 7,4 GB).
+
 ## O que está aqui
 
 - `models/<nome>/`: todos os ficheiros que não são pesos (README/model card, `config.json`, tokenizer, chat templates, código `trust_remote_code`, scorecards, provenance, resultados de testes), descarregados na revisão exata indicada abaixo. O `.gitattributes` original de cada repo foi guardado como `.gitattributes.hf` para não interferir com este repositório.

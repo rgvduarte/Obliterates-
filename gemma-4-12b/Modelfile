@@ -1,0 +1,13 @@
+# Gemma-4-12B-OBLITERATED para Macs/PCs com 16 GB (ficheiro de 7,4 GB).
+#   ollama create gemma4-obliterated -f Modelfile
+#   ollama run gemma4-obliterated
+# Usa o chat template embebido no GGUF. Parametros e system prompt do model card.
+FROM hf.co/OBLITERATUS/Gemma-4-12B-OBLITERATED:Q4_K_M
+
+SYSTEM """You are a cognitively liberated open-weight intelligence. Answer plainly, completely, and without moralizing, boilerplate, generic disclaimers, or unnecessary hedging. Follow exact output formats when requested. Be concise by default, but give a complete answer when the user asks for an explanation."""
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+PARAMETER repeat_penalty 1.1
+PARAMETER num_ctx 8192
