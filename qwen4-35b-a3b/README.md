@@ -93,7 +93,10 @@ Não testado: o deploy no Hugging Face em si e o proxy do HF com `/v1/messages`.
 ## Problemas conhecidos
 
 - Log do endpoint com `unknown pre-tokenizer type: 'qwen4'`: a imagem do llama.cpp é anterior ao suporte do Qwen4 (início de dezembro de 2026). Apaga o endpoint e volta a criar com `LLAMA_IMAGE` numa versão mais recente.
-- Erro de permissões no `deploy`: o token do login pelo browser pode não ter permissão para criar endpoints. Cria um token **Write** em https://huggingface.co/settings/tokens e faz `hf auth login --token O_TEU_TOKEN`.
+- `missing permissions: inference.endpoints.read` (ou outro erro de permissões) no `deploy`: o token não tem acesso a Inference Endpoints. Em https://huggingface.co/settings/tokens usa um token **Fine-grained** com "Make calls to your Inference Endpoints" e "Manage your Inference Endpoints", e faz `hf auth login --token O_TEU_TOKEN`.
+- `Payment method required`: a conta não tem cartão. Adiciona um em https://huggingface.co/settings/billing e repete o `deploy`. Nada é criado nem cobrado antes disso.
+- `type='protected' is no longer supported`: tens uma versão antiga deste kit. Atualiza o repo (`git pull`).
+- Para gerir um endpoint de uma organização, ou sem `hf auth login`, define `HF_NAMESPACE` com o nome da conta.
 
 ## Limitações
 

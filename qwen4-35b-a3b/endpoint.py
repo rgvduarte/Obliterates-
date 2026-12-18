@@ -17,6 +17,7 @@ from pathlib import Path
 from huggingface_hub import HfApi
 
 NAME = os.environ.get("ENDPOINT_NAME", "qwen4-obliterated")
+NAMESPACE = os.environ.get("HF_NAMESPACE") or None  # por defeito: o utilizador do login
 REPO = "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF"
 REVISION = "3a17b19e4d9a68de131b33bb14e1fda44ec41a34"
 GGUF = "Qwen4-35B-A3B-OBLITERATED-Q4_K_M-00001-of-00003.gguf"
@@ -70,7 +71,8 @@ def main():
             instance_type=INSTANCE,
             instance_size="x1",
             region="us",
-            type="protected",
+            type="authenticated",
+            namespace=NAMESPACE,
             min_replica=0,
             max_replica=1,
             scale_to_zero_timeout=15,
@@ -83,7 +85,7 @@ def main():
         print("Pronto. Liga o Claude Code com: ./claude-qwen.sh")
         return
 
-    ep = api.get_inference_endpoint(NAME)
+    ep = api.get_inference_endpoint(NAME, namespace=NAMESPACE)
     if cmd == "status":
         print(f"{ep.name}: {ep.status}")
         save_url(ep)
