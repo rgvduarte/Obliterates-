@@ -99,7 +99,7 @@ O [`kaggle-qwen4.ipynb`](kaggle-qwen4.ipynb) corre o modelo nas 2 GPUs T4 gráti
 1. Cria conta em https://www.kaggle.com e verifica o telemóvel nas definições da conta. Sem isso o Kaggle não dá GPU nem internet.
 2. Descarrega o notebook: abre https://github.com/rgvduarte/Obliterates-/blob/HEAD/qwen4-35b-a3b/kaggle-qwen4.ipynb e carrega no botão **Download raw file** (seta para baixo, em cima à direita do ficheiro).
 3. No Kaggle: **Create > New Notebook**, depois **File > Import Notebook** e escolhe o ficheiro.
-4. No painel **Settings**: Accelerator `GPU T4 x2` e Internet ligada.
+4. No painel **Settings**: Accelerator `GPU T4 x2` e Internet ligada. Se o Kaggle disser `Your account is too new to use accelerators`, escolhe Accelerator `None`: o notebook corre o modelo no CPU, bem mais devagar (no teste aqui com 4 CPUs, cerca de 4 tokens/s), e responde sem raciocínio por defeito.
 5. **Run All**. Da primeira vez demora 20 a 30 min: compila o llama.cpp e descarrega 33 GB ao mesmo tempo.
 6. Numa célula nova: `chat("A tua pergunta")`. Opções no fim do notebook.
 7. No fim: **Stop Session**, para não gastar a quota semanal de GPU.
