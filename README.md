@@ -8,6 +8,8 @@ Com 16 GB de memória, usa [`gemma-4-12b/`](gemma-4-12b) (Gemma-4-12B-OBLITERATE
 
 Para usar no Claude Code: [`qwen4-35b-a3b/`](qwen4-35b-a3b) (Qwen4-35B-A3B-OBLITERATED num Hugging Face Inference Endpoint).
 
+Para conversar com o Qwen4 de graça: [`qwen4-35b-a3b/kaggle-qwen4.ipynb`](qwen4-35b-a3b/kaggle-qwen4.ipynb) nas GPUs do Kaggle.
+
 ## O que está aqui
 
 - `models/<nome>/`: todos os ficheiros que não são pesos (README/model card, `config.json`, tokenizer, chat templates, código `trust_remote_code`, scorecards, provenance, resultados de testes), descarregados na revisão exata indicada abaixo. O `.gitattributes` original de cada repo foi guardado como `.gitattributes.hf` para não interferir com este repositório.

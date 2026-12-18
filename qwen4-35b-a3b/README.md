@@ -14,6 +14,8 @@ Corre numa GPU alugada ao Hugging Face. Nada é descarregado para o teu computad
 
 Porquê llama.cpp e não vLLM: a versão mais recente do vLLM (0.35.0) não reconhece a arquitetura `Qwen4MoeForConditionalGeneration` deste checkpoint. O GGUF usa a arquitetura `qwen4exp`, suportada pelo llama.cpp, e traz o chat template com tool calls.
 
+**Sem cartão:** para só conversar com o modelo, usa as GPUs grátis do Kaggle com o [`kaggle-qwen4.ipynb`](kaggle-qwen4.ipynb). Ver [Grátis no Kaggle](#grátis-no-kaggle-só-para-conversar).
+
 ## 1. Preparar (uma vez)
 
 1. Conta no Hugging Face com método de pagamento: https://huggingface.co/settings/billing
@@ -89,6 +91,22 @@ Com o mesmo GGUF e a mesma configuração do `endpoint.py`, num llama.cpp local 
 - Claude Code 2.1.346 lançado pelo `claude-qwen.sh` (modo `--bare`): pediu para criar um ficheiro, o modelo usou a ferramenta Write e o ficheiro ficou correto, em 2 turnos.
 
 Não testado: o deploy no Hugging Face em si e o proxy do HF com `/v1/messages`.
+
+## Grátis no Kaggle (só para conversar)
+
+O [`kaggle-qwen4.ipynb`](kaggle-qwen4.ipynb) corre o modelo nas 2 GPUs T4 grátis do Kaggle. Serve só para conversar dentro do notebook. Não ligues o Claude Code nem abras túneis: as regras do Kaggle não o permitem e arriscas a conta.
+
+1. Cria conta em https://www.kaggle.com e verifica o telemóvel nas definições da conta. Sem isso o Kaggle não dá GPU nem internet.
+2. Descarrega o notebook: abre https://github.com/rgvduarte/Obliterates-/blob/HEAD/qwen4-35b-a3b/kaggle-qwen4.ipynb e carrega no botão **Download raw file** (seta para baixo, em cima à direita do ficheiro).
+3. No Kaggle: **Create > New Notebook**, depois **File > Import Notebook** e escolhe o ficheiro.
+4. No painel **Settings**: Accelerator `GPU T4 x2` e Internet ligada.
+5. **Run All**. Da primeira vez demora 20 a 30 min: compila o llama.cpp e descarrega 33 GB ao mesmo tempo.
+6. Numa célula nova: `chat("A tua pergunta")`. Opções no fim do notebook.
+7. No fim: **Stop Session**, para não gastar a quota semanal de GPU.
+
+O modelo (33 GB) não cabe todo nas duas T4 (2x 16 GB). O llama.cpp põe automaticamente o resto no CPU, por isso fica mais lento do que no endpoint. Cada sessão nova volta a compilar e a descarregar.
+
+Testado aqui em CPU (2026-12-18), com as mesmas células: download e verificação SHA256, ajuste do pre-tokenizer, compilação do llama.cpp, arranque, conversa com histórico e os níveis de raciocínio off, low e high. Não testado: o Kaggle em si (compilação com CUDA e as GPUs T4).
 
 ## Problemas conhecidos
 
