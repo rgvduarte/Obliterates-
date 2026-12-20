@@ -106,7 +106,7 @@ O [`kaggle-qwen4.ipynb`](kaggle-qwen4.ipynb) corre o modelo nas 2 GPUs T4 gráti
 
 O modelo (33 GB) não cabe todo nas duas T4 (2x 16 GB). O llama.cpp põe automaticamente o resto no CPU, por isso fica mais lento do que no endpoint. Cada sessão nova volta a compilar e a descarregar.
 
-Testado aqui em CPU (2026-12-18), com as mesmas células: download e verificação SHA256, ajuste do pre-tokenizer, compilação do llama.cpp, arranque, conversa com histórico e os níveis de raciocínio off, low e high. Não testado: o Kaggle em si (compilação com CUDA e as GPUs T4).
+Testado aqui em CPU (2026-12-18), com as mesmas células: download e verificação SHA256, ajuste do pre-tokenizer, compilação do llama.cpp, arranque, conversa com histórico e os níveis de raciocínio off, low e high. No Kaggle (2026-12-20) o notebook detetou as 2 T4 e o CUDA 13, e a primeira compilação falhou com `CUDA::cuda_driver ... target was not found`. Está corrigido, mas a compilação com CUDA e a conversa nas T4 ainda não foram confirmadas.
 
 ## Problemas conhecidos
 
