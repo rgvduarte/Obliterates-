@@ -99,14 +99,16 @@ O [`kaggle-qwen4.ipynb`](kaggle-qwen4.ipynb) corre o modelo nas 2 GPUs T4 gráti
 1. Cria conta em https://www.kaggle.com e verifica o telemóvel nas definições da conta. Sem isso o Kaggle não dá GPU nem internet.
 2. Descarrega o notebook: abre https://github.com/rgvduarte/Obliterates-/blob/HEAD/qwen4-35b-a3b/kaggle-qwen4.ipynb e carrega no botão **Download raw file** (seta para baixo, em cima à direita do ficheiro).
 3. No Kaggle: **Create > New Notebook**, depois **File > Import Notebook** e escolhe o ficheiro.
-4. No painel **Settings**: Accelerator `GPU T4 x2` e Internet ligada. Se o Kaggle disser `Your account is too new to use accelerators`, escolhe Accelerator `None`: o notebook corre o modelo no CPU, bem mais devagar (no teste aqui com 4 CPUs, cerca de 4 tokens/s), e responde sem raciocínio por defeito.
-5. **Run All**. Da primeira vez demora 20 a 30 min: compila o llama.cpp e descarrega 33 GB ao mesmo tempo.
-6. Numa célula nova: `chat("A tua pergunta")`. Opções no fim do notebook.
+4. No painel **Settings** (Session options): Accelerator `GPU T4 x2`, Internet ligada e Persistence `Files only`. Com `Files only`, o llama.cpp compilado fica guardado e as sessões seguintes arrancam em poucos minutos. Se o Kaggle disser `Your account is too new to use accelerators`, escolhe Accelerator `None`: o notebook corre o modelo no CPU, bem mais devagar (no teste aqui com 4 CPUs, cerca de 4 tokens/s), e responde sem raciocínio por defeito.
+5. **Run All** e deixa o browser aberto. Da primeira vez demora 20 a 30 min: compila o llama.cpp e descarrega 33 GB ao mesmo tempo.
+6. No fim aparece uma janela de conversa: escreve na caixa e carrega em **Enviar**. As respostas aparecem formatadas. Também podes usar `chat("A tua pergunta")` numa célula nova.
 7. No fim: **Stop Session**, para não gastar a quota semanal de GPU.
 
-O modelo (33 GB) não cabe todo nas duas T4 (2x 16 GB). O llama.cpp põe automaticamente o resto no CPU, por isso fica mais lento do que no endpoint. Cada sessão nova volta a compilar e a descarregar.
+O modelo (33 GB) não cabe todo nas duas T4 (2x 16 GB). O llama.cpp põe automaticamente o resto no CPU, por isso fica mais lento do que no endpoint. Cada sessão nova volta a descarregar o modelo; sem Persistence `Files only`, também volta a compilar.
 
-Testado aqui em CPU (2026-12-18), com as mesmas células: download e verificação SHA256, ajuste do pre-tokenizer, compilação do llama.cpp, arranque, conversa com histórico e os níveis de raciocínio off, low e high. No Kaggle (2026-12-20) o notebook detetou as 2 T4 e o CUDA 13, e a primeira compilação falhou com `CUDA::cuda_driver ... target was not found`. Está corrigido, mas a compilação com CUDA e a conversa nas T4 ainda não foram confirmadas.
+O notebook usa uma versão fixa do llama.cpp (a incluída no llama-cpp-python 0.3.38, verificada por SHA256), para que uma alteração no llama.cpp não parta a compilação.
+
+Testado aqui em CPU (2026-12-18), com as mesmas células: download e verificação SHA256, ajuste do pre-tokenizer, compilação do llama.cpp, arranque, conversa com histórico e os níveis de raciocínio off, low e high. No Kaggle (2026-12-20) o notebook detetou as 2 T4 e o CUDA 13, e a primeira compilação falhou com `CUDA::cuda_driver ... target was not found`. Está corrigido. Testado aqui depois disso (2026-12-20), sem GPU: a compilação com CUDA 13.0 para as T4 (sm_75) termina em 10 min com 4 CPUs, o binário arranca e é reutilizado na sessão seguinte, e a janela de conversa e o `chat()` mostram bem acentos, €, negrito e erros (contra um servidor simulado). A conversa nas T4 do Kaggle ainda não foi confirmada.
 
 ## Problemas conhecidos
 
