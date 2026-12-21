@@ -89,6 +89,6 @@ Ordenados por tamanho total no Hugging Face. "?" significa licença não declara
 ---
 
 <p align="center">
-  <a href="https://flammable.pt"><img src="assets/flammable.svg" alt="Altamente inflamável" width="96"></a><br>
-  <sub>Aceso por <a href="https://flammable.pt">flammable.pt</a>. Manter longe de fontes de calor.</sub>
+  <a href="https://flammable.pt"><img src="assets/flammable.svg" alt="Flammable: tecnologia, web3, energia" width="360"></a><br>
+  <sub>Aceso por <a href="https://flammable.pt">Flammable</a>. A fénix não se pode apagar; este repositório também não. Manter longe de água.</sub>
 </p>
