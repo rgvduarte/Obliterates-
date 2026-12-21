@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="-120 -120 240 240" role="img" aria-label="Altamente inflamável">
+  <title>Altamente inflamável</title>
+  <defs>
+    <linearGradient id="fogo" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#e10600"/>
+      <stop offset="0.55" stop-color="#ff8a00"/>
+      <stop offset="1" stop-color="#ffd000"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .chama { animation: tremer 1.4s ease-in-out infinite; transform-origin: 0px 70px; }
+    @keyframes tremer { 0%, 100% { transform: scale(1, 1); } 35% { transform: scale(1.05, 0.95); } 70% { transform: scale(0.96, 1.06); } }
+  </style>
+  <rect x="-76" y="-76" width="152" height="152" transform="rotate(45)" fill="#fff" stroke="#e10600" stroke-width="12" stroke-linejoin="round"/>
+  <g class="chama" transform="scale(0.75)">
+    <path d="M0,-88 C20,-58 52,-36 52,6 C52,46 29,70 0,70 C-29,70 -52,46 -52,6 C-52,-20 -33,-39 -22,-62 C-18,-40 -8,-29 3,-25 C1,-46 -6,-66 0,-88 Z" fill="url(#fogo)"/>
+    <path d="M0,4 C10,15 21,25 21,40 C21,56 11,64 0,64 C-11,64 -21,56 -21,42 C-21,30 -13,22 -8,12 C-6,22 -2,26 2,28 C2,18 -2,10 0,4 Z" fill="#ffe680"/>
+  </g>
+  <rect x="-46" y="58" width="92" height="7" rx="3" fill="#111"/>
+</svg>

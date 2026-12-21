@@ -1,4 +1,27 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Repositório sagrado do Gonçalo Duarte. Cuidado: use with caution." width="100%">
+</p>
+
 # Obliterates
+
+<p align="center">
+  <img src="https://img.shields.io/badge/estado-sagrado-ff8a00?labelColor=111" alt="estado: sagrado">
+  <img src="https://img.shields.io/badge/risco-altamente%20inflam%C3%A1vel-e10600?labelColor=111" alt="risco: altamente inflamável">
+  <img src="https://img.shields.io/badge/use-with%20caution-ffcc00?labelColor=111" alt="use with caution">
+</p>
+
+> [!CAUTION]
+> **Estás a entrar no repositório sagrado do Gonçalo Duarte.**
+> Aqui moram modelos sem filtros, sem trela e sem pedir licença. Use with caution: manusear com luvas, manter longe de chamas, crianças e chefes.
+
+### Regras do templo
+
+1. Não se faz `force push` no altar.
+2. Estes modelos respondem a tudo e não verificam nada. O que fazes com as respostas é responsabilidade tua.
+3. Se alguma coisa partir, a culpa foi do estagiário.
+4. Em caso de incêndio: `git commit`, `git push`, sair do edifício.
+
+## O que é isto
 
 Espelho dos 29 modelos públicos da organização [OBLITERATUS](https://huggingface.co/OBLITERATUS) no Hugging Face (snapshot de 2026-12-14). A organização não tem datasets nem spaces.
 
@@ -62,3 +85,10 @@ Ordenados por tamanho total no Hugging Face. "?" significa licença não declara
 | [DeepSeek-V4.1-Flash-1017-obliterated](models/DeepSeek-V4.1-Flash-1017-obliterated) | deepseek-ai/DeepSeek-V4.1-Flash-1017 | mit | 1.51 TB | [`29a9f99`](https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated/tree/29a9f99) |
 | [Hy4-OBLITERATED-BF16-v1](models/Hy4-OBLITERATED-BF16-v1) | tencent/Hy4 | other | 1.54 TB | [`edcdd8f`](https://huggingface.co/OBLITERATUS/Hy4-OBLITERATED-BF16-v1/tree/edcdd8f) |
 | [Kimi-K3-OBLITERATED-MXFP4-v1](models/Kimi-K3-OBLITERATED-MXFP4-v1) | MoonshotAI/Kimi-K3 | other | 1.56 TB | [`6eecd02`](https://huggingface.co/OBLITERATUS/Kimi-K3-OBLITERATED-MXFP4-v1/tree/6eecd02) |
+
+---
+
+<p align="center">
+  <a href="https://flammable.pt"><img src="assets/flammable.svg" alt="Altamente inflamável" width="96"></a><br>
+  <sub>Aceso por <a href="https://flammable.pt">flammable.pt</a>. Manter longe de fontes de calor.</sub>
+</p>
