@@ -29,9 +29,11 @@ Espelho dos 29 modelos públicos da organização [OBLITERATUS](https://huggingf
 
 Com 16 GB de memória, usa [`gemma-4-12b/`](gemma-4-12b) (Gemma-4-12B-OBLITERATED, 7,4 GB).
 
-Para usar no Claude Code: [`qwen4-35b-a3b/`](qwen4-35b-a3b) (Qwen4-35B-A3B-OBLITERATED num Hugging Face Inference Endpoint).
+**Para programar (modelo principal):** [Qwen4-35B-A3B Fable-5 Coding Distill](models/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF), um fine-tune de programação do Qwen4-35B-A3B. Não é da OBLITERATUS nem é sem filtros: ver [Fora da OBLITERATUS](#fora-da-obliteratus).
 
-Para conversar com o Qwen4 de graça: [`qwen4-35b-a3b/kaggle-qwen4.ipynb`](qwen4-35b-a3b/kaggle-qwen4.ipynb) nas GPUs do Kaggle.
+Para usar no Claude Code: [`qwen4-35b-a3b/`](qwen4-35b-a3b), num Hugging Face Inference Endpoint. Usa o Fable por defeito; `MODELO=obliterated` usa o Qwen4-35B-A3B-OBLITERATED.
+
+Para conversar com o Qwen4 de graça: [`qwen4-35b-a3b/kaggle-qwen4.ipynb`](qwen4-35b-a3b/kaggle-qwen4.ipynb) nas GPUs do Kaggle, com o Fable ou o OBLITERATED.
 
 ## O que está aqui
 
@@ -85,6 +87,24 @@ Ordenados por tamanho total no Hugging Face. "?" significa licença não declara
 | [DeepSeek-V4.1-Flash-1017-obliterated](models/DeepSeek-V4.1-Flash-1017-obliterated) | deepseek-ai/DeepSeek-V4.1-Flash-1017 | mit | 1.51 TB | [`29a9f99`](https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated/tree/29a9f99) |
 | [Hy4-OBLITERATED-BF16-v1](models/Hy4-OBLITERATED-BF16-v1) | tencent/Hy4 | other | 1.54 TB | [`edcdd8f`](https://huggingface.co/OBLITERATUS/Hy4-OBLITERATED-BF16-v1/tree/edcdd8f) |
 | [Kimi-K3-OBLITERATED-MXFP4-v1](models/Kimi-K3-OBLITERATED-MXFP4-v1) | MoonshotAI/Kimi-K3 | other | 1.56 TB | [`6eecd02`](https://huggingface.co/OBLITERATUS/Kimi-K3-OBLITERATED-MXFP4-v1/tree/6eecd02) |
+
+## Fora da OBLITERATUS
+
+Modelos de outros autores, juntados a pedido. Estão no `MANIFEST.json` e no `download.sh` como os outros.
+
+| Modelo | Base | Licença | Tamanho | Revisão |
+|---|---|---|---|---|
+| [Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF](models/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF) | Qwen/Qwen4-35B-A3B | apache-2.0 | 157.6 GB | [`bc7cb79`](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF/tree/bc7cb79) |
+
+**Qwen4-35B-A3B Fable-5 Coding Distill** (de `banyohavlusu23`):
+- Fine-tune LoRA do Qwen4-35B-A3B com 400 exemplos de programação e debugging atribuídos ao Fable 5, de um dataset de terceiros. As alegações de qualidade são do autor e ninguém as verificou de forma independente.
+- Não é abliterado: mantém as recusas do Qwen4 original.
+- Os GGUF não trazem a tabela engram (`per_layer_token_embd`). Precisa dela à parte, com `--ple`: [`banyohavlusu23/Qwen4-35B-A3B-PLE-Q8_0-GGUF`](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-PLE-Q8_0-GGUF) (21,8 GB) ou `engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file` de [`unsloth/Qwen4-35B-A3B-GGUF`](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) (11,5 GB).
+- `make_ollama.py` e `merge_fable.py` são scripts do autor, guardados aqui como estão. Lê-os antes de os correr.
+
+```bash
+./download.sh Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF ~/modelos -- --include "*Q4_K_M*"
+```
 
 ---
 
